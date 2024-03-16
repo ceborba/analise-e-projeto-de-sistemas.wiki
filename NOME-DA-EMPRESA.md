@@ -1,4 +1,3 @@
-# _**Nome da empresa**_
 # _**Nome do software**_
 # _**MISSÃO**_
 

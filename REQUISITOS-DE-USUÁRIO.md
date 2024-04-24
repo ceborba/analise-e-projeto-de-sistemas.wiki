@@ -172,19 +172,19 @@
 ### Requisitos Não-Funcionais
 > RQNF-01 - A IA deve processar as imagens e gerar o diário de obra em menos de 5 minutos, mesmo para grandes conjuntos de imagens. (Velocidade)
 
-> RQNF-02 - O sistema deve fornecer uma interface de usuário intuitiva e fácil de usar para adicionar comentários e notas às fotos, garantindo uma experiência positiva para o usuário.
+> RQNF-02 - O sistema deve fornecer uma interface de usuário fácil de usar para adicionar comentários e notas às fotos, garantindo uma experiência positiva para o usuário. (Facilidade de uso)
 
-> RQNF-03 - Facilidade de uso: A interface do usuário para criar e visualizar o cronograma e o gráfico de Gantt deve ser intuitiva e de fácil aprendizado para engenheiros de todos os níveis de habilidade. (Facilidade de uso)
+> RQNF-03 - A interface para criar e visualizar o cronograma e o gráfico de Gantt deve ser fácil o aprendizado para engenheiros de todos os níveis de habilidade. (Facilidade de uso)
 
-> RQNF-04 - O sistema deve permitir que os usuários personalizem o layout e o conteúdo do dashboard de acordo com suas preferências e necessidades individuais, aumentando a flexibilidade e a usabilidade.
+> RQNF-04 - O sistema deve permitir que os usuários personalizem o layout e o conteúdo do dashboard de acordo com suas preferências e necessidades individuais, para aumentar a flexibilidade e usabilidade. (Facilidade de uso)
 
 > RQNF-05 - A IA deve ser capaz de reconhecer corretamente pelo menos 90% das atividades nas imagens do diário de obra, para garantir a precisão das informações registradas. (Confiabilidade)
 
-> RQNF-06 - O sistema deve garantir que a notificação de confirmação seja enviada em menos de 5 segundos após o recebimento das fotos, garantindo uma resposta rápida aos usuários.
+> RQNF-06 - O sistema deve garantir que a notificação de confirmação seja enviada em menos de 5 segundos após o recebimento das fotos, garantindo uma resposta rápida aos usuários. (Velocidade)
 
 > RQNF-07 - O sistema deve ser capaz de lidar com diferentes condições de iluminação e qualidade das imagens da obra, garantindo um desempenho consistente do reconhecimento de atividades pela IA. (Robustez)
 
-> RQNF-08 - O sistema deve ser capaz de lidar com múltiplos lembretes e prazos definidos pelos supervisores, garantindo uma gestão eficaz do tempo e dos recursos.
+> RQNF-08 - O sistema deve ser capaz de lidar com múltiplos lembretes e prazos definidos pelos supervisores, garantindo uma gestão eficaz do tempo e dos recursos. (Robustez)
 
 
 

@@ -57,7 +57,7 @@
 |Entradas| Imagens da obra.|
 |Origem| Dispositivo do usuário|
 |Saídas| Diário de obra gerado automaticamente.|
-|Destino| IA e servidores BuildApp|
+|Destino| IA e servidores BuildApp |
 |Ação| Analisar as imagens e identificar atividades.|
 |Informações necessárias| Imagens de qualidade da obra.|
 |Pré-condições| IA treinada e imagens disponíveis.|
@@ -86,3 +86,56 @@
 > RQNF-03 - A IA deve ser capaz de reconhecer corretamente pelo menos 90% das atividades nas imagens do diário de obra, para garantir a precisão das informações registradas. (Confiabilidade)
 
 > RQNF-04 - O sistema deve ser capaz de lidar com diferentes condições de iluminação e qualidade das imagens da obra, garantindo um desempenho consistente do reconhecimento de atividades pela IA. (Robustez)
+
+## Matriz de rastreabilidade
+
+||UR-01|UR-02|UR-03|UR-04|UR-05|UR-06|UR-07|UR-08|UR-09|UR-10|UR-11|UR-12|UR-13|UR-14|UR-15|UR-16|UR-17|UR-18|UR-19|UR-20|UR-21|UR-22|UR-23|UR-24| 
+|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
+|RQF-01||||
+|RQF-02||||
+|RQF-03||||
+|RQF-04||||
+|RQF-05||||
+|RQF-06||||
+|RQF-07||||
+|RQF-08||||
+|RQF-09||||
+|RQF-10||||
+|RQF-11||||
+|RQF-12||||
+|RQF-13||||
+|RQF-14||||
+|RQF-15||||
+|RQF-16||||
+|RQF-17||||
+|RQF-18||||
+|RQF-19||||
+|RQF-20||||
+|RQF-21||||
+|RQF-22||||
+|RQF-23||||
+|RQF-24||||
+|RQNF-01||||
+|RQNF-02||||
+|RQNF-03||||
+|RQNF-04||||
+|RQNF-05||||
+|RQNF-06||||
+|RQNF-07||||
+|RQNF-08||||
+|RQNF-09||||
+|RQNF-10||||
+|RQNF-11||||
+|RQNF-12||||
+|RQNF-13||||
+|RQNF-14||||
+|RQNF-15||||
+|RQNF-16||||
+|RQNF-17||||
+|RQNF-18||||
+|RQNF-19||||
+|RQNF-20||||
+|RQNF-21||||
+|RQNF-22||||
+|RQNF-23||||
+|RQNF-24||||

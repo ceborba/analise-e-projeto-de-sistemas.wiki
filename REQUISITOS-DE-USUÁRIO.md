@@ -70,9 +70,9 @@
 |Efeito Colateral| Maior controle e organização sobre o projeto.|
 
 
-|RQF-02|Funcionalidade|
+|RQF-02|Comentários e notas|
 |-|-|
-|Função| Adicionar Comentários e Notas|
+|Função| Adicionar comentários e notas|
 |Descrição| Este requisito permite aos usuários inserir comentários e notas em fotos enviadas para o sistema, fornecendo informações adicionais sobre as tarefas.|
 |Entradas| Foto da tarefa, texto do comentário/nota.|
 |Origem| Software BuildApp.|
@@ -192,14 +192,14 @@
 
 ||UR-01|UR-02|UR-03|UR-04|UR-05|UR-06|UR-07|UR-08|UR-09|UR-10|UR-11|UR-12|UR-13|UR-14|UR-15|UR-16|UR-17|UR-18|UR-19|UR-20|UR-21|UR-22|UR-23|UR-24| 
 |-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|RQF-01|x||||||||||||||||||||||||
-|RQF-02||x|||||||||||||||||||||||
-|RQF-03|||X||||||||||||||||||||||
-|RQF-04||||X|||||||||||||||||||||
-|RQF-05|||||||||||||||||||||||||
+|RQF-01||X|||||||||||||||||||||||
+|RQF-02|||||||||||||||||||||||||
+|RQF-03|||||||||||X||||||||||||||
+|RQF-04|||||||||||||||||||||||||
+|RQF-05|X||||||||||||||||||||||||
 |RQF-06|||||||||||||||||||||||||
 |RQF-07|||||||||||||||||||||||||
-|RQF-08|||||||||||||||||||||||||
+|RQF-08||||||||||||||||X|||||||||
 |RQF-09|||||||||||||||||||||||||
 |RQF-10|||||||||||||||||||||||||
 |RQF-11|||||||||||||||||||||||||

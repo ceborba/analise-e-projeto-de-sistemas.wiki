@@ -70,7 +70,7 @@
 |Efeito Colateral| Maior controle e organização sobre o projeto.|
 
 
-|RQF-01-A|Funcionalidade|
+|RQF-02|Funcionalidade|
 |-|-|
 |Função| Adicionar Comentários e Notas|
 |Descrição| Este requisito permite aos usuários inserir comentários e notas em fotos enviadas para o sistema, fornecendo informações adicionais sobre as tarefas.|
@@ -85,7 +85,7 @@
 |Efeito Colateral| Melhoria na documentação das tarefas e na comunicação entre os membros da equipe.|
 
 
-|RQF-02|Gráfico de Gantt|
+|RQF-03|Gráfico de Gantt|
 |-|-|
 |Funcão| Gráfico de Gantt para auxiliar nas tarefas.|
 |Descrição| Gráfico de Gantt para melhor entendimento de responsabilidade e tarefas do projeto.|
@@ -99,7 +99,7 @@
 |Pós-condições| Gráfico de Gantt atualizado conforme alterações.|
 |Efeito Colateral| Melhora na rastreabilidade de responsáveis por tarefas, prazos e organização do projeto.|
 
-|RQF-02-A| Dashboard de Resumo de Tarefas|
+|RQF-04| Dashboard de Resumo de Tarefas|
 |-|-|
 |Funcão| Este requisito apresenta um resumo visual das tarefas concluídas e pendentes em um dashboard, proporcionando uma visão geral do progresso do projeto.|
 |Descrição| Este requisito apresenta um resumo visual das tarefas concluídas e pendentes em um dashboard, proporcionando uma visão geral do progresso do projeto|
@@ -113,7 +113,7 @@
 |Pós-condições| Dashboard atualizado com o resumo das tarefas.|
 |Efeito Colateral| Melhoria na capacidade de acompanhamento do progresso do projeto e na tomada de decisões informadas.|
 
-|RQF-03|Inteligência Artificial|
+|RQF-05|Inteligência Artificial|
 |-|-|
 |Função| Utilizar IA para gerar diário de obra.|
 |Descrição| O usuário envia ou faz uma fotografia da tarefa realizada no dia, para que a IA possa analisar e entender a tarefa realizada, assim, gerando um diário de obra e marcando como concluídoa tarefa realizada após aprovaçãodo usuário|
@@ -127,7 +127,7 @@
 |Pós-condições| Diário de obra atualizado com as atividades identificadas.|
 |Efeito Colateral| Melhora na velocidade de execução de diários de obra e automatização da tarefa|
 
-|RQF-03-A|Confirmação de Recebimento de Fotos|
+|RQF-06|Confirmação de Recebimento de Fotos|
 |-|-|
 |Função| Utilizar IA para gerar diário de obra.|
 |Descrição|  Este requisito envia uma notificação imediata de confirmação após o recebimento bem-sucedido das fotos das tarefas, garantindo aos colaboradores que suas contribuições foram registradas pelo sistema.|
@@ -141,7 +141,7 @@
 |Pós-condições| Notificação de confirmação enviada com sucesso.|
 |Efeito Colateral| Aumento da confiança dos colaboradores no sistema e melhoria na comunicação entre a equipe.|
 
-|RQF-04|Tarefas Pendentes|
+|RQF-07|Tarefas Pendentes|
 |-|-|
 |Função| IA reconhecer tarefas pendentes.|
 |Descrição| A IA checa cronograma e gráfico de Gantt para ver se há alguma atividade pendente, caso houver, notifica o usuário.|
@@ -155,7 +155,7 @@
 |Pós-condições| Atividades reconhecidas e informadas ao usuário.|
 |Efeito Colateral| Ajuda na compreensãodas tarefas pendentes para o término do projeto.|
 
-|RQF-04-A|Definição de Lembretes e Prazos|
+|RQF-08|Definição de Lembretes e Prazos|
 |-|-|
 |Função| IA reconhecer tarefas pendentes.|
 |Descrição| Este requisito permite aos supervisores definir lembretes e prazos para as tarefas, com opções de notificação para os colaboradores, visando garantir o cumprimento dos cronogramas do projeto.|
@@ -172,22 +172,19 @@
 ### Requisitos Não-Funcionais
 > RQNF-01 - A IA deve processar as imagens e gerar o diário de obra em menos de 5 minutos, mesmo para grandes conjuntos de imagens. (Velocidade)
 
-> RQNF-01-A - O sistema deve fornecer uma interface de usuário intuitiva e fácil de usar para adicionar comentários e notas às fotos, garantindo uma experiência positiva para o usuário.
+> RQNF-02 - O sistema deve fornecer uma interface de usuário intuitiva e fácil de usar para adicionar comentários e notas às fotos, garantindo uma experiência positiva para o usuário.
 
+> RQNF-03 - Facilidade de uso: A interface do usuário para criar e visualizar o cronograma e o gráfico de Gantt deve ser intuitiva e de fácil aprendizado para engenheiros de todos os níveis de habilidade. (Facilidade de uso)
 
-> RQNF-02 - Facilidade de uso: A interface do usuário para criar e visualizar o cronograma e o gráfico de Gantt deve ser intuitiva e de fácil aprendizado para engenheiros de todos os níveis de habilidade. (Facilidade de uso)
+> RQNF-04 - O sistema deve permitir que os usuários personalizem o layout e o conteúdo do dashboard de acordo com suas preferências e necessidades individuais, aumentando a flexibilidade e a usabilidade.
 
-> RQNF-02-A - O sistema deve permitir que os usuários personalizem o layout e o conteúdo do dashboard de acordo com suas preferências e necessidades individuais, aumentando a flexibilidade e a usabilidade.
+> RQNF-05 - A IA deve ser capaz de reconhecer corretamente pelo menos 90% das atividades nas imagens do diário de obra, para garantir a precisão das informações registradas. (Confiabilidade)
 
+> RQNF-06 - O sistema deve garantir que a notificação de confirmação seja enviada em menos de 5 segundos após o recebimento das fotos, garantindo uma resposta rápida aos usuários.
 
-> RQNF-03 - A IA deve ser capaz de reconhecer corretamente pelo menos 90% das atividades nas imagens do diário de obra, para garantir a precisão das informações registradas. (Confiabilidade)
+> RQNF-07 - O sistema deve ser capaz de lidar com diferentes condições de iluminação e qualidade das imagens da obra, garantindo um desempenho consistente do reconhecimento de atividades pela IA. (Robustez)
 
-> RQNF-03-A - O sistema deve garantir que a notificação de confirmação seja enviada em menos de 5 segundos após o recebimento das fotos, garantindo uma resposta rápida aos usuários.
-
-
-> RQNF-04 - O sistema deve ser capaz de lidar com diferentes condições de iluminação e qualidade das imagens da obra, garantindo um desempenho consistente do reconhecimento de atividades pela IA. (Robustez)
-
-> RQNF-04-A - O sistema deve ser capaz de lidar com múltiplos lembretes e prazos definidos pelos supervisores, garantindo uma gestão eficaz do tempo e dos recursos.
+> RQNF-08 - O sistema deve ser capaz de lidar com múltiplos lembretes e prazos definidos pelos supervisores, garantindo uma gestão eficaz do tempo e dos recursos.
 
 
 

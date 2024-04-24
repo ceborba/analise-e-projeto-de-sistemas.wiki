@@ -16,39 +16,39 @@
 
 ### Should have
 
-> UR-01 - Como engenheiro, quero poder criar e visualizar um cronograma de projeto, para gerenciar as etapas e prazos do projeto.
+> UR-06 - Como engenheiro, quero poder criar e visualizar um cronograma de projeto, para gerenciar as etapas e prazos do projeto.
 
-> UR-02 - Como engenheiro de obra, desejo ter a capacidade de adicionar comentários e notas às fotos enviadas para o sistema, para fornecer informações adicionais sobre as tarefas.
+> UR-07 - Como engenheiro de obra, desejo ter a capacidade de adicionar comentários e notas às fotos enviadas para o sistema, para fornecer informações adicionais sobre as tarefas.
 
-> UR-03 -  Como usuário, necessito de uma IA para separar arquivos de cada área para ter mobilidade e tempo para trabalhos curto-prazo e longo-prazo.
+> UR-08 -  Como usuário, necessito de uma IA para separar arquivos de cada área para ter mobilidade e tempo para trabalhos curto-prazo e longo-prazo.
 
-> UR-04 - O supervisor de obra deve ter a capacidade de revisar e editar as descrições geradas pela inteligência artificial, garantindo a precisão e relevância das informações apresentadas no relatório.
+> UR-09 - O supervisor de obra deve ter a capacidade de revisar e editar as descrições geradas pela inteligência artificial, garantindo a precisão e relevância das informações apresentadas no relatório.
 
-> UR-05 - Como supervisor de obras, quero poder criar novas planilhas com base nas informações e analise da IA sobre a andamento da obra, para melhor tomada de decisão sobre a próxima etapa.
+> UR-10 - Como supervisor de obras, quero poder criar novas planilhas com base nas informações e analise da IA sobre a andamento da obra, para melhor tomada de decisão sobre a próxima etapa.
 
 ### Could have
 
-> UR-01 - Como engenheiro, quero utilizar um gráfico de Gantt para representar visualmente as atividades do projeto, para uma melhor compreensão e acompanhamento.
+> UR-11 - Como engenheiro, quero utilizar um gráfico de Gantt para representar visualmente as atividades do projeto, para uma melhor compreensão e acompanhamento.
 
-> UR-02 - Como gerente de projeto, gostaria de ter a opção de visualizar um resumo das tarefas concluídas e pendentes em um dashboard, para ter uma visão geral do progresso do projeto
+> UR-12 - Como gerente de projeto, gostaria de ter a opção de visualizar um resumo das tarefas concluídas e pendentes em um dashboard, para ter uma visão geral do progresso do projeto
 
-> UR-03 - Como usuário, poderia ter uma IA que faria comparações de informações de antigas tarefas e atuais para melhores escolhas. 
+> UR-13 - Como usuário, poderia ter uma IA que faria comparações de informações de antigas tarefas e atuais para melhores escolhas. 
 
-> UR-04 - Como gerente de projeto quero receber notificações automáticas sobre a conclusão dos relatórios diários, permitindo uma rápida revisão e aprovação das atividades registradas.
+> UR-14 - Como gerente de projeto quero receber notificações automáticas sobre a conclusão dos relatórios diários, permitindo uma rápida revisão e aprovação das atividades registradas.
 
-> UR-05 - Como cliente do projeto, acho que poderia ter uma funcionalidade para notificar e enviar fotos dos processos da obra para os clientes, para que possamos ter acesso ao andamento da obra. 
+> UR-15 - Como cliente do projeto, acho que poderia ter uma funcionalidade para notificar e enviar fotos dos processos da obra para os clientes, para que possamos ter acesso ao andamento da obra. 
 
 ### Would have
 
-> UR-01 - Como engenheiro, quero que a IA me diga quais tarefas faltam para o termino do projeto sem que eu abra o cronograma, para facilitar e automatizar meu trabalho.
+> UR-16 - Como engenheiro, quero que a IA me diga quais tarefas faltam para o termino do projeto sem que eu abra o cronograma, para facilitar e automatizar meu trabalho.
 
-> UR-02 - Como supervisor de obra, gostaria de ter a capacidade de definir lembretes e prazos para as tarefas, para garantir o cumprimento dos cronogramas.
+> UR-17 - Como supervisor de obra, gostaria de ter a capacidade de definir lembretes e prazos para as tarefas, para garantir o cumprimento dos cronogramas.
 
-> UR-03 - Como usuário, eu gostaria que houvesse uma IA  para notificação de metas batidas por dia e mostrada ao final do mês os dados de tarefas feitas e tarefas não feitas no prazo determinado.
+> UR-18 - Como usuário, eu gostaria que houvesse uma IA  para notificação de metas batidas por dia e mostrada ao final do mês os dados de tarefas feitas e tarefas não feitas no prazo determinado.
 
-> UR-04 - Os trabalhadores em campo poderia  ter a opção de adicionar comentários adicionais ou notas de voz às imagens enviadas, para fornecer contextos adicionais sobre as atividades realizadas.
+> UR-19 - Os trabalhadores em campo poderia  ter a opção de adicionar comentários adicionais ou notas de voz às imagens enviadas, para fornecer contextos adicionais sobre as atividades realizadas.
 
-> UR-05 - Como supervisor de obras, gostaria que a IA me dissesse quais projetos estão avançados e quais estão em atraso com base nas fotos e informações da obra sem que eu precise visita-la diariamente.
+> UR-20 - Como supervisor de obras, gostaria que a IA me dissesse quais projetos estão avançados e quais estão em atraso com base nas fotos e informações da obra sem que eu precise visita-la diariamente.
 
 
 ## Requisitos de sistema

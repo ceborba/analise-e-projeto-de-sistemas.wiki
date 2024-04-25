@@ -4,51 +4,62 @@
 
 ###  Must have
 
-> UR-01 - Como engenheiro, quero poder utilizar a IA para analisar imagens de obras e gerar automaticamente um diário de obra, para registrar o progresso e as atividades realizadas.
+> UR-01 - Como engenheiro, quero poder utilizar a IA para analisar imagens de obras, para registrar o progresso.
 
 > UR-02 - Como colaborador da equipe de construção, desejo receber uma confirmação imediata após o envio das fotos das tarefas, para garantir que foram recebidas pelo sistema.
 
-> UR-03 - Como usuário, preciso de um suporte que ensinasse como utilizar os itens fornecidos do site, pela plataforma manualmente e com utilização do plano mensal (IA).
+> UR-04 - Como colaborador quero poder fazer o upload de imagens das atividades diárias, para utilizar a IA.
 
-> UR-04 - Como colaborador quero poder fazer o upload de imagens das atividades diárias em um formato específico, e o sistema deve automaticamente gerar um relatório descritivo dessas atividades, destacando os principais detalhes. .
+> UR-05 - Como engenheiro, necessito de uma câmera para tirar fotos do que foi feito na obra, para.
 
-> UR-05 - Como engenheiro, necessito de uma câmera para tirar fotos do que foi feito na obra e envia-las para a IA fazer a analise e salva-la na pasta, assim podendo dar continuidade no projeto.
+> UR-06 - Como engenheiro, quero poder utilizar a IA para gerar o diário de obra, para registrar o progresso.
 
 ### Should have
 
-> UR-06 - Como engenheiro, quero poder criar e visualizar um cronograma de projeto, para gerenciar as etapas e prazos do projeto.
+> UR-06 - Como engenheiro, quero poder criar um cronograma de projeto, para gerenciar o projeto.
 
-> UR-07 - Como engenheiro de obra, desejo ter a capacidade de adicionar comentários e notas às fotos enviadas para o sistema, para fornecer informações adicionais sobre as tarefas.
+> UR-07 - Como engenheiro de obra, desejo ter a capacidade de adicionar comentários  às fotos enviadas para o sistema, para fornecer informações adicionais sobre as tarefas.
 
-> UR-08 -  Como usuário, necessito de uma IA para separar arquivos de cada área para ter mobilidade e tempo para trabalhos curto-prazo e longo-prazo.
+> UR-08 -  Como usuário, necessito de uma aba para separar arquivos de cada área para ter mobilidade para trabalhos curto-prazo e longo-prazo.
 
-> UR-09 - O supervisor de obra deve ter a capacidade de revisar e editar as descrições geradas pela inteligência artificial, garantindo a precisão e relevância das informações apresentadas no relatório.
+> UR-09 - Como supervisor de obra, desejo ter a capacidade de organizar descrições geradas pela inteligência artificial, para garantir a precisão informações apresentadas no relatório.
 
-> UR-10 - Como supervisor de obras, quero poder criar novas planilhas com base nas informações e analise da IA sobre a andamento da obra, para melhor tomada de decisão sobre a próxima etapa.
+> UR-10 - Como supervisor de obras, quero poder criar novas planilhas com base nas informações da IA sobre o andamento da obra, para melhor tomada de decisão sobre a próxima etapa.
+
+> UR-11 - Como cliente, desejo uma aba com os planos de assinatura do software, para entender qual o melhor para minha empresa.
 
 ### Could have
 
-> UR-11 - Como engenheiro, quero utilizar um gráfico de Gantt para representar visualmente as atividades do projeto, para uma melhor compreensão e acompanhamento.
+> UR-12 - Como engenheiro, quero utilizar um gráfico de Gantt representando visualmente as atividades do projeto, para uma melhor compreensão e acompanhamento.
 
-> UR-12 - Como gerente de projeto, gostaria de ter a opção de visualizar um resumo das tarefas concluídas e pendentes em um dashboard, para ter uma visão geral do progresso do projeto
+> UR-13 - Como gerente de projeto, gostaria de ter a opção de visualizar um resumo das tarefas em um dashboard, para ter uma visão geral do progresso do projeto
 
-> UR-13 - Como usuário, poderia ter uma IA que faria comparações de informações de antigas tarefas e atuais para melhores escolhas. 
+> UR-14 - Como usuário, desejo ter uma aba para fazer comparações de informações de antigas tarefas e atuais para melhores escolhas. 
 
-> UR-14 - Como gerente de projeto quero receber notificações automáticas sobre a conclusão dos relatórios diários, permitindo uma rápida revisão e aprovação das atividades registradas.
+> UR-15 - Como gerente de projeto quero receber notificações automáticas sobre a conclusão dos relatórios diários, para uma rápida revisão e aprovação das atividades registradas.
 
-> UR-15 - Como cliente do projeto, acho que poderia ter uma funcionalidade para notificar e enviar fotos dos processos da obra para os clientes, para que possamos ter acesso ao andamento da obra. 
+> UR-16 - Como gerente do projeto, desejo  uma funcionalidade para notificar e enviar fotos dos processos da obra para os clientes, para ter visão sobre o andamento da obra. 
+
+> UR-17 - Como usuário, preciso de uma aba tutorial que ensine como utilizar os itens fornecidos do site, para que eu possa saber utilizar.
+
+> UR-18 - Como usuário, necessito de uma aba para fazer envio dos diários aos supervisores, para que a tarefa esteja concluída.
+
+> UR-19 - Como supervisor do projeto, desejo ter uma aba para organizar as fotos, para maior entendimento de datas e tarefas.
+
 
 ### Would have
 
-> UR-16 - Como engenheiro, quero que a IA me diga quais tarefas faltam para o termino do projeto sem que eu abra o cronograma, para facilitar e automatizar meu trabalho.
+> UR-20 - Como engenheiro, quero que uma aba que me informe quais tarefas faltam para o termino do projeto sem que eu abra o cronograma, para facilitar e automatizar meu trabalho.
 
-> UR-17 - Como supervisor de obra, gostaria de ter a capacidade de definir lembretes e prazos para as tarefas, para garantir o cumprimento dos cronogramas.
+> UR-21 - Como supervisor de obra, gostaria de ter a capacidade de definir lembretes e prazos para as tarefas, para garantir o cumprimento dos cronogramas.
 
-> UR-18 - Como usuário, eu gostaria que houvesse uma IA  para notificação de metas batidas por dia e mostrada ao final do mês os dados de tarefas feitas e tarefas não feitas no prazo determinado.
+> UR-22 - Como usuário, eu gostaria que houvesse a notificação de metas batidas por dia, para analisar o desempenho do projeto.
 
-> UR-19 - Os trabalhadores em campo poderia  ter a opção de adicionar comentários adicionais ou notas de voz às imagens enviadas, para fornecer contextos adicionais sobre as atividades realizadas.
+> UR-23 - Como supervisor de projeto, eu desejo que tenha uma aba exclusiva que me informe os usuários on-line, para supervisionar o trabalho da equipe.
 
-> UR-20 - Como supervisor de obras, gostaria que a IA me dissesse quais projetos estão avançados e quais estão em atraso com base nas fotos e informações da obra sem que eu precise visita-la diariamente.
+> UR-24 - Como supervisor de obras, gostaria que a IA me dissesse o andamento do projeto com base nas fotos e informações da obra sem que eu precise visita-la diariamente.
+
+
 
 
 ## Requisitos de sistema
@@ -170,22 +181,21 @@
 |Efeito Colateral| Melhoria na gestão do tempo e dos recursos, garantindo uma maior eficiência na execução das tarefas.|
 
 ### Requisitos Não-Funcionais
-> RQNF-01 - A IA deve processar as imagens e gerar o diário de obra em menos de 5 minutos, mesmo para grandes conjuntos de imagens. (Velocidade)
+> RQNF-01 - A IA deve processar as imagens e gerar o diário de obra em menos de 5 minutos. (Velocidade)
 
-> RQNF-02 - O sistema deve fornecer uma interface de usuário fácil de usar para adicionar comentários e notas às fotos, garantindo uma experiência positiva para o usuário. (Facilidade de uso)
+> RQNF-02 - O sistema deve fornecer uma interface de usuário com icones grandes para ser de fácil visualização, para uma experiência positiva para o usuário. (Facilidade de uso)
 
-> RQNF-03 - A interface para criar e visualizar o cronograma e o gráfico de Gantt deve ser fácil o aprendizado para engenheiros de todos os níveis de habilidade. (Facilidade de uso)
+> RQNF-03 - A interface para criar e visualizar o cronograma e o gráfico de Gantt deve ter botões com significados únicos para facilitar o entendimento do uso. (Facilidade de uso)
 
-> RQNF-04 - O sistema deve permitir que os usuários personalizem o layout e o conteúdo do dashboard de acordo com suas preferências e necessidades individuais, para aumentar a flexibilidade e usabilidade. (Facilidade de uso)
+> RQNF-04 - O sistema deve permitir que os usuários escolham preferências e necessidades individuais, para aumentar a flexibilidade e usabilidade. (Facilidade de uso)
 
 > RQNF-05 - A IA deve ser capaz de reconhecer corretamente pelo menos 90% das atividades nas imagens do diário de obra, para garantir a precisão das informações registradas. (Confiabilidade)
 
-> RQNF-06 - O sistema deve garantir que a notificação de confirmação seja enviada em menos de 5 segundos após o recebimento das fotos, garantindo uma resposta rápida aos usuários. (Velocidade)
+> RQNF-06 - O sistema deve garantir que a notificação de confirmação seja enviada em menos de 5 segundos após o recebimento das fotos, para poupar tempo. (Velocidade)
 
-> RQNF-07 - O sistema deve ser capaz de lidar com diferentes condições de iluminação e qualidade das imagens da obra, garantindo um desempenho consistente do reconhecimento de atividades pela IA. (Robustez)
+> RQNF-07 - O sistema deve ser capaz de lidar com diferentes condições de iluminação e qualidade das imagens da obra, para um melhor diário de obra. (Robustez)
 
-> RQNF-08 - O sistema deve ser capaz de lidar com múltiplos lembretes e prazos definidos pelos supervisores, garantindo uma gestão eficaz do tempo e dos recursos. (Robustez)
-
+> RQNF-08 - O sistema deve ser capaz de lidar com múltiplos lembretes e prazos definidos pelos supervisores, garantindo uma gestão eficaz do tempo. (Robustez)
 
 
 ## Matriz de rastreabilidade

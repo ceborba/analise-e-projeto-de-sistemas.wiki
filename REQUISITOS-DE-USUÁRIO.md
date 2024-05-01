@@ -69,7 +69,7 @@
 |RQF-01|Cronograma|
 |-|-|
 |Função| Cronograma de Projeto.|
-|Descrição| Cronograma de atividades disponibilizando a inclusãode tarefas com suas respectivas datas de entrega e responsáveis.|
+|Descrição| Cronograma de atividades disponibilizando a inclusão de tarefas com suas respectivas datas de entrega e responsáveis.|
 |Entradas| Dados do projeto, etapas, prazos.|
 |Origem| Software BuildApp.|
 |Saídas| Cronograma visualizado pelo usuário.|
@@ -383,7 +383,7 @@
 ### Requisitos Não-Funcionais
 > RQNF-01 - A IA deve processar as imagens e gerar o diário de obra em menos de 5 minutos. (Velocidade)
 
-> RQNF-02 - O sistema deve fornecer uma interface de usuário com icones grandes para ser de fácil visualização, para uma experiência positiva para o usuário. (Facilidade de uso)
+> RQNF-02 - O sistema deve fornecer uma interface de usuário com ícones grandes para ser de fácil visualização, para uma experiência positiva para o usuário. (Facilidade de uso)
 
 > RQNF-03 - A interface para criar e visualizar o cronograma e o gráfico de Gantt deve ter botões com significados únicos para facilitar o entendimento do uso. (Facilidade de uso)
 
@@ -397,13 +397,13 @@
 
 > RQNF-08 - O sistema deve ser capaz de lidar com múltiplos lembretes e prazos definidos pelos supervisores, garantindo uma gestão eficaz do tempo. (Robustez)
 
-> RQNF-09
+> RQNF-09 - A câmera deve ter uma boa resolução para capturar imagens claras e detalhadas do progresso da obra. (Confiabilidade)
 
-> RQNF-10
+> RQNF-10 - O sistema deve fornecer as informações e análise da obra diretamente para a tabela em até 30 segundos. (Velocidade) 
 
-> RQNF-11
+> RQNF-11 - Os diários de obra devem ter o tamanho máximo de 200MB. (Tamanho)
 
-> RQNF-12
+> RQNF-12 - Após a análise a IA deve informar qual obra está em atraso ou avançada em até 10 segundos. (Velocidade)
 
 > RQNF-13
 

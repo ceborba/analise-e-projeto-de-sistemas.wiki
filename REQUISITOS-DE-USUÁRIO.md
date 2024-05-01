@@ -8,11 +8,11 @@
 
 > UR-02 - Como colaborador da equipe de construção, desejo receber uma confirmação imediata após o envio das fotos das tarefas, para garantir que foram recebidas pelo sistema.
 
-> UR-04 - Como colaborador quero poder fazer o upload de imagens das atividades diárias, para registrar no diário de obra.
+> UR-03 - Como colaborador quero poder fazer o upload de imagens das atividades diárias, para registrar no diário de obra.
 
-> UR-05 - Como engenheiro, necessito de uma câmera no aplicativo para tirar fotos do que foi feito na obra, para poder enviá-las após para o site.
+> UR-04 - Como engenheiro, necessito de uma câmera no aplicativo para tirar fotos do que foi feito na obra, para poder enviá-las após para o site.
 
-> UR-06 - Como engenheiro, quero poder gerar o diário de obra, para registrar o progresso.
+> UR-05 - Como engenheiro, quero poder gerar o diário de obra, para registrar o progresso.
 
 ### Should have
 
@@ -434,12 +434,12 @@
 
 ||UR-01|UR-02|UR-03|UR-04|UR-05|UR-06|UR-07|UR-08|UR-09|UR-10|UR-11|UR-12|UR-13|UR-14|UR-15|UR-16|UR-17|UR-18|UR-19|UR-20|UR-21|UR-22|UR-23|UR-24| 
 |-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|RQF-01||X|||||||||||||||||||||||
-|RQF-02|||||||||||||||||||||||||
-|RQF-03|||||||||||X||||||||||||||
-|RQF-04|||||||||||||||||||||||||
-|RQF-05|X||||||||||||||||||||||||
-|RQF-06|||||||||||||||||||||||||
+|RQF-01||||||X|||||||||||||||||||
+|RQF-02|||||||X||||||||||||||||||
+|RQF-03||||||||||||X|||||||||||||
+|RQF-04|||||||||||||X||||||||||||
+|RQF-05|||||X||||||||||||||||||||
+|RQF-06||X|||||||||||||||||||||||
 |RQF-07|||||||||||||||||||||||||
 |RQF-08||||||||||||||||X|||||||||
 |RQF-09|||||||||||||||||||||||||

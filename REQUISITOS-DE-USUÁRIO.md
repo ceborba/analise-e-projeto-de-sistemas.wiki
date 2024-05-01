@@ -180,6 +180,214 @@
 |Pós-condições| Lembretes e prazos definidos e notificações enviadas conforme configurado.|
 |Efeito Colateral| Melhoria na gestão do tempo e dos recursos, garantindo uma maior eficiência na execução das tarefas.|
 
+|RQF-09|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-10|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-11|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-12|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-13|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-14|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-15|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-16|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-17|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-18|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-19|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-20|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-21|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-22|Template|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-23|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
+|RQF-24|Nome do requisito|
+|-|-|
+|Função| Sincronizar mídia de dispositivo móvel|
+|Descrição||
+|Entradas||
+|Origem||
+|Saídas||
+|Destino||
+|Ação||
+|Pré-condição||
+|Pós-condição||
+|Efeitos Colaterais||
+
 ### Requisitos Não-Funcionais
 > RQNF-01 - A IA deve processar as imagens e gerar o diário de obra em menos de 5 minutos. (Velocidade)
 
@@ -196,6 +404,38 @@
 > RQNF-07 - O sistema deve ser capaz de lidar com diferentes condições de iluminação e qualidade das imagens da obra, para um melhor diário de obra. (Robustez)
 
 > RQNF-08 - O sistema deve ser capaz de lidar com múltiplos lembretes e prazos definidos pelos supervisores, garantindo uma gestão eficaz do tempo. (Robustez)
+
+> RQNF-09
+
+> RQNF-10
+
+> RQNF-11
+
+> RQNF-12
+
+> RQNF-13
+
+> RQNF-14
+
+> RQNF-15
+
+> RQNF-16
+
+> RQNF-17
+
+> RQNF-18
+
+> RQNF-19
+
+> RQNF-20
+
+> RQNF-21
+
+> RQNF-22
+
+> RQNF-23
+
+> RQNF-24
 
 
 ## Matriz de rastreabilidade

@@ -4,15 +4,15 @@
 
 ###  Must have
 
-> UR-01 - Como engenheiro, quero poder utilizar a IA para analisar imagens de obras, para registrar o progresso.
+> UR-01 - Como engenheiro, quero poder salvar imagens de obras, para registrar o progresso.
 
 > UR-02 - Como colaborador da equipe de construção, desejo receber uma confirmação imediata após o envio das fotos das tarefas, para garantir que foram recebidas pelo sistema.
 
-> UR-04 - Como colaborador quero poder fazer o upload de imagens das atividades diárias, para utilizar a IA.
+> UR-04 - Como colaborador quero poder fazer o upload de imagens das atividades diárias, para registrar no diário de obra.
 
-> UR-05 - Como engenheiro, necessito de uma câmera para tirar fotos do que foi feito na obra, para.
+> UR-05 - Como engenheiro, necessito de uma câmera no aplicativo para tirar fotos do que foi feito na obra, para poder enviá-las após para o site.
 
-> UR-06 - Como engenheiro, quero poder utilizar a IA para gerar o diário de obra, para registrar o progresso.
+> UR-06 - Como engenheiro, quero poder gerar o diário de obra, para registrar o progresso.
 
 ### Should have
 
@@ -20,13 +20,13 @@
 
 > UR-07 - Como engenheiro de obra, desejo ter a capacidade de adicionar comentários  às fotos enviadas para o sistema, para fornecer informações adicionais sobre as tarefas.
 
-> UR-08 -  Como usuário, necessito de uma aba para separar arquivos de cada área para ter mobilidade para trabalhos curto-prazo e longo-prazo.
+> UR-08 -  Como usuário, necessito de uma função de separar arquivos de cada área, para ter mobilidade para trabalhos curto-prazo e longo-prazo.
 
 > UR-09 - Como supervisor de obra, desejo ter a capacidade de organizar descrições geradas pela inteligência artificial, para garantir a precisão informações apresentadas no relatório.
 
-> UR-10 - Como supervisor de obras, quero poder criar novas planilhas com base nas informações da IA sobre o andamento da obra, para melhor tomada de decisão sobre a próxima etapa.
+> UR-10 - Como supervisor de obras, quero poder gerar novas tabelas com base nas informações da IA sobre o andamento da obra, para melhor tomada de decisão sobre a próxima etapa.
 
-> UR-11 - Como cliente, desejo uma aba com os planos de assinatura do software, para entender qual o melhor para minha empresa.
+> UR-11 - Como cliente, desejo uma tabela com os planos de assinatura do software, para entender qual o melhor para minha empresa.
 
 ### Could have
 
@@ -34,28 +34,28 @@
 
 > UR-13 - Como gerente de projeto, gostaria de ter a opção de visualizar um resumo das tarefas em um dashboard, para ter uma visão geral do progresso do projeto
 
-> UR-14 - Como usuário, desejo ter uma aba para fazer comparações de informações de antigas tarefas e atuais para melhores escolhas. 
+> UR-14 - Como usuário, desejo ter uma tabela para fazer comparações de informações de antigas tarefas e atuais, para melhores escolhas. 
 
 > UR-15 - Como gerente de projeto quero receber notificações automáticas sobre a conclusão dos relatórios diários, para uma rápida revisão e aprovação das atividades registradas.
 
-> UR-16 - Como gerente do projeto, desejo  uma funcionalidade para notificar e enviar fotos dos processos da obra para os clientes, para ter visão sobre o andamento da obra. 
+> UR-16 - Como gerente do projeto, desejo  uma funcionalidade para notificar e enviar fotos dos processos da obra para os donos das obras, para ter visão sobre o andamento da obra. 
 
-> UR-17 - Como usuário, preciso de uma aba tutorial que ensine como utilizar os itens fornecidos do site, para que eu possa saber utilizar.
+> UR-17 - Como usuário, preciso de um tutorial no software que ensine como utilizar os itens fornecidos do site, para que eu possa saber utilizar.
 
-> UR-18 - Como usuário, necessito de uma aba para fazer envio dos diários aos supervisores, para que a tarefa esteja concluída.
+> UR-18 - Como usuário, necessito de uma opção de envio para fazer envio dos diários aos supervisores, para que a tarefa esteja concluída.
 
-> UR-19 - Como supervisor do projeto, desejo ter uma aba para organizar as fotos, para maior entendimento de datas e tarefas.
+> UR-19 - Como supervisor do projeto, desejo ter uma função para organizar as fotos, para maior entendimento de datas e tarefas.
 
 
 ### Would have
 
-> UR-20 - Como engenheiro, quero que uma aba que me informe quais tarefas faltam para o termino do projeto sem que eu abra o cronograma, para facilitar e automatizar meu trabalho.
+> UR-20 - Como engenheiro, quero que o software me informe quais tarefas faltam para o termino do projeto sem que eu abra o cronograma, para facilitar e automatizar meu trabalho.
 
 > UR-21 - Como supervisor de obra, gostaria de ter a capacidade de definir lembretes e prazos para as tarefas, para garantir o cumprimento dos cronogramas.
 
 > UR-22 - Como usuário, eu gostaria que houvesse a notificação de metas batidas por dia, para analisar o desempenho do projeto.
 
-> UR-23 - Como supervisor de projeto, eu desejo que tenha uma aba exclusiva que me informe os usuários on-line, para supervisionar o trabalho da equipe.
+> UR-23 - Como supervisor de projeto, eu desejo que o software me informe os usuários on-line, para supervisionar o trabalho da equipe.
 
 > UR-24 - Como supervisor de obras, gostaria que a IA me dissesse o andamento do projeto com base nas fotos e informações da obra sem que eu precise visita-la diariamente.
 
@@ -75,7 +75,6 @@
 |Saídas| Cronograma visualizado pelo usuário.|
 |Destino| Aplicativo e site BuildApp.|
 |Ação| Criar, visualizar, editar e excluir cronogramas.|
-|Informações necessárias| Detalhes do projeto e suas atividades.|
 |Pré-condições| Projeto iniciado.|
 |Pós-condições| Cronograma atualizado conforme alterações.|
 |Efeito Colateral| Maior controle e organização sobre o projeto.|
@@ -90,7 +89,6 @@
 |Saídas| Foto com comentários/notas adicionadas.|
 |Destino| Engenheiros de obra e colaboradores da equipe de construção.|
 |Ação|  Permitir que os usuários insiram comentários e notas nas fotos durante o envio.|
-|Informações necessárias| Foto da tarefa e texto do comentário/nota.|
 |Pré-condições| Sistema online e foto da tarefa disponível.|
 |Pós-condições| Foto com comentários/notas adicionadas enviada com sucesso.|
 |Efeito Colateral| Melhoria na documentação das tarefas e na comunicação entre os membros da equipe.|
@@ -105,7 +103,6 @@
 |Saídas| Gráfico de Gantt visualizado pelo usuário.|
 |Destino| Aplicativo e site BuildApp.|
 |Ação| Representar visualmente as atividades do projeto.|
-|Informações necessárias| Detalhes do projeto e suas atividades.|
 |Pré-condições| Projeto iniciado.|
 |Pós-condições| Gráfico de Gantt atualizado conforme alterações.|
 |Efeito Colateral| Melhora na rastreabilidade de responsáveis por tarefas, prazos e organização do projeto.|
@@ -119,21 +116,19 @@
 |Saídas| Resumo visual das tarefas.|
 |Destino| Gerentes de projeto e supervisores de obra|
 |Ação| Apresentar um resumo visual das tarefas concluídas e pendentes em um dashboard.|
-|Informações necessárias| Dados atualizados das tarefas.|
 |Pré-condições| Sistema online e dados das tarefas disponíveis.|
 |Pós-condições| Dashboard atualizado com o resumo das tarefas.|
 |Efeito Colateral| Melhoria na capacidade de acompanhamento do progresso do projeto e na tomada de decisões informadas.|
 
-|RQF-05|Inteligência Artificial|
+|RQF-05|Diário de obra|
 |-|-|
-|Função| Utilizar IA para gerar diário de obra.|
-|Descrição| O usuário envia ou faz uma fotografia da tarefa realizada no dia, para que a IA possa analisar e entender a tarefa realizada, assim, gerando um diário de obra e marcando como concluídoa tarefa realizada após aprovaçãodo usuário|
+|Função| Realizar um diário de obra.|
+|Descrição| O usuário envia ou faz uma fotografia da tarefa realizada no dia, para que a IA possa analisar e entender a tarefa realizada, assim, gerando um diário de obra e marcando como concluído a tarefa realizada após aprovação do usuário|
 |Entradas| Imagens da obra.|
 |Origem| Dispositivo do usuário|
 |Saídas| Diário de obra gerado automaticamente.|
 |Destino| IA e servidores BuildApp |
 |Ação| Analisar as imagens e identificar atividades.|
-|Informações necessárias| Imagens de qualidade da obra.|
 |Pré-condições| IA treinada e imagens disponíveis.|
 |Pós-condições| Diário de obra atualizado com as atividades identificadas.|
 |Efeito Colateral| Melhora na velocidade de execução de diários de obra e automatização da tarefa|
@@ -147,7 +142,6 @@
 |Saídas| Notificação de confirmação de recebimento.|
 |Destino| Este requisito envia uma notificação imediata de confirmação após o recebimento bem-sucedido das fotos das tarefas, garantindo aos colaboradores que suas contribuições foram registradas pelo sistema.|
 |Ação| Enviar uma notificação imediata de confirmação após o recebimento das fotos das tarefas.|
-|Informações necessárias| Foto recebida e informações do remetente.|
 |Pré-condições| Sistema online e foto recebida.|
 |Pós-condições| Notificação de confirmação enviada com sucesso.|
 |Efeito Colateral| Aumento da confiança dos colaboradores no sistema e melhoria na comunicação entre a equipe.|
@@ -161,10 +155,9 @@
 |Saídas| Atividades pendentes em ambos.|
 |Destino| Usuário|
 |Ação| Reconhecer e classificar automaticamente as atividades pendentes para o termino do projeto.|
-|Informações necessárias| Solicitar para a IA que verifique as atividades pendentes.|
 |Pré-condições| IA treinada e cronograma/gráfico montado.|
 |Pós-condições| Atividades reconhecidas e informadas ao usuário.|
-|Efeito Colateral| Ajuda na compreensãodas tarefas pendentes para o término do projeto.|
+|Efeito Colateral| Ajuda na compreensão das tarefas pendentes para o término do projeto.|
 
 |RQF-08|Definição de Lembretes e Prazos|
 |-|-|
@@ -175,62 +168,61 @@
 |Saídas| Notificações de lembretes e prazos.|
 |Destino| Supervisores de obra e colaboradores da equipe de construção.|
 |Ação| Permitir que os supervisores definam lembretes e prazos para as tarefas, com opções de notificação para os colaboradores.|
-|Informações necessárias| Tarefas a serem lembradas/prazos definidos e lista de colaboradores.|
 |Pré-condições| Sistema online e definição de lembretes/prazos.|
 |Pós-condições| Lembretes e prazos definidos e notificações enviadas conforme configurado.|
 |Efeito Colateral| Melhoria na gestão do tempo e dos recursos, garantindo uma maior eficiência na execução das tarefas.|
 
-|RQF-09|Nome do requisito|
+|RQF-09|Câmera|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função| Tirar foto da etapa realizada|
+|Descrição| Tira a foto de uma determinada etapa concluída na obra|
+|Entradas| Registro da etapa realizada na obra.|
+|Origem| Dispositivo do usuário.|
+|Saídas| Foto enviada para a IA analisar.|
+|Destino| Diário de obra.|
+|Ação| Tirar foto|
+|Pré-condição| Permitir acesso a câmera.|
+|Pós-condição| Enviar a foto para IA fazer a análise.|
+|Efeitos Colaterais| Nenhum.|
 
-|RQF-10|Nome do requisito|
+|RQF-10|Tabela de Andamento|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função| Informar andamento da obra|
+|Descrição| Tabela gerada pela IA com informações da obra para melhor tomada de decisões futuras.|
+|Entradas| Informações sobre atual estado da obra.|
+|Origem| Informações sobre o andamento da obra fornecidas pela  IA.|
+|Saídas| Tabela pronta para visualização.|
+|Destino| Arquivos do supervisor.|
+|Ação| Criar, conferir estado da obra, conferir analise da IA sobre a obra, editar.|
+|Pré-condição| Analise e informações da IA sobre a obra feita.|
+|Pós-condição| Tabela concluída e decisões sobre próximas etapas criadas.|
+|Efeitos Colaterais| Terá de ser constantemente atualizada conforme o andamento da obra, oque tomará tempo.|
 
-|RQF-11|Nome do requisito|
+|RQF-11|Chat com o dono da obra|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função| Informar o atual estado da obra, tirar a foto e envia-la ao dono da obra.|
+|Descrição| Envio de fotos e informações da obra para o dono da obra, assim mantendo o mesmo informado sobre o andamento da obra.|
+|Entradas| Informações geradas pela IA, acesso as fotos retiradas anteriormente.|
+|Origem| Informações da IA e fotos salvas.|
+|Saídas| Foto enviada ao dono da obra.|
+|Destino| Dono da obra|
+|Ação| Tirar a foto, enviar pra IA fazer analise, enviar para o dono da obra.|
+|Pré-condição| Foto já analisada pela IA.|
+|Pós-condição| Acesso do dono da obra ao andamento da obra.|
+|Efeitos Colaterais| Nenhum.|
 
-|RQF-12|Nome do requisito|
+|RQF-12|Notificação do andamento|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função| Notificar e descrever andamento da obra.|
+|Descrição| A IA com base em diários de obra já gerados e fotos, irá notificar e descrever o andamento da obra para o supervisor analisar e definir os próximos passos.|
+|Entradas| Diários de obra e imagens.|
+|Origem| IA|
+|Saídas| Atual etapa da obra, etapa em atraso, etapa avançada.|
+|Destino| Tabela de andamento de obras do supervisor, arquivos do mesmo.|
+|Ação| Consultar a IA sobre o andamento dos projetos.|
+|Pré-condição| Analise da IA feita e projetos em andamento.|
+|Pós-condição| Supervisão realizada de forma mais eficiente|
+|Efeitos Colaterais| No processo de recolher todas as informações para enviar ao supervisor a IA ficara indisponível por alguns segundos no servidor do cliente.|
 
 |RQF-13|Nome do requisito|
 |-|-|

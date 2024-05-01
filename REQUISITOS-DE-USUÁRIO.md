@@ -405,13 +405,13 @@
 
 > RQNF-12 - Após a análise a IA deve informar qual obra está em atraso ou avançada em até 10 segundos. (Velocidade)
 
-> RQNF-13
+> RQNF-13 - O tempo de resposta da IA avisar sobre tarefas do dia será no momento em que o login for feito para não ocorrer nenhum problema (Velocidade)
 
-> RQNF-14
+> RQNF-14 - O sistema receberá atualizações para evitar bugs e erros e não atrapalhar a experiência.  (Confiabilidade)
 
-> RQNF-15
+> RQNF-15 - O serviço seria disponível para sistemas operacionais (Windows, MacOS, Android, IOS, etc...) (Portabilidade) 
 
-> RQNF-16
+> RQNF-16 - O serviço de suporte ficaria 24/7 online para atender usuários que precisassem de ajuda nos serviços. (Confiabilidade)
 
 > RQNF-17
 

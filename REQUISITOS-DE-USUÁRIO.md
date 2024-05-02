@@ -413,13 +413,13 @@
 
 > RQNF-16 - O serviço de suporte ficaria 24/7 online para atender usuários que precisassem de ajuda nos serviços. (Confiabilidade)
 
-> RQNF-17
+> RQNF-17 -  O sistema deve ser capaz de reconhecer automaticamente e classificar fotos com base em critérios como data, localização geográfica, pessoas identificadas e conteúdo visual, para facilitar a organização e a busca de imagens. (Automatização)
 
-> RQNF-18
+> RQNF-18 - O sistema deve ser acessível para pessoas com deficiências visuais, auditivas e motoras, seguindo as diretrizes de acessibilidade WCAG 2.1, para proporcionar uma experiência inclusiva. (Acessibilidade)
 
-> RQNF-19
+> RQNF-19 - O sistema deve oferecer opções de planos flexíveis e personalizáveis, permitindo aos usuários escolherem recursos e serviços de acordo com suas necessidades e orçamento. (Flexibilidade)
 
-> RQNF-20
+> RQNF-20 - O sistema deve garantir que as atualizações de status e notificações de envio sejam entregues aos supervisores e partes interessadas em menos de 1 minuto após a submissão dos relatórios, para manter a comunicação eficiente e oportuna. (Eficiência de Comunicação)
 
 > RQNF-21
 

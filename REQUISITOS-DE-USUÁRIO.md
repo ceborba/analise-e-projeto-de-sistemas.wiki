@@ -26,7 +26,7 @@
 
 > UR-10 - Como supervisor de obras, quero poder gerar novas tabelas com base nas informações da IA sobre o andamento da obra, para melhor tomada de decisão sobre a próxima etapa.
 
-> UR-11 - Como cliente, desejo uma tabela com os planos de assinatura do software, para entender qual o melhor para minha empresa.
+> UR-11 - O sistema deve oferecer diferentes níveis de acesso, permitindo que diferentes usuários, como engenheiros, supervisores e gerentes, tenham permissões específicas de visualização e edição de relatórios.
 
 ### Could have
 
@@ -36,7 +36,7 @@
 
 > UR-14 - Como usuário, desejo ter uma tabela para fazer comparações de informações de antigas tarefas e atuais, para melhores escolhas. 
 
-> UR-15 - Como gerente de projeto quero receber notificações automáticas sobre a conclusão dos relatórios diários, para uma rápida revisão e aprovação das atividades registradas.
+> UR-15 - Os usuários devem poder configurar notificações personalizadas, como lembretes para enviar o diário de obra ou alertas sobre a revisão dos relatórios
 
 > UR-16 - Como gerente do projeto, desejo  uma funcionalidade para notificar e enviar fotos dos processos da obra para os donos das obras, para ter visão sobre o andamento da obra. 
 
@@ -55,9 +55,9 @@
 
 > UR-22 - Como usuário, eu gostaria que houvesse a notificação de metas batidas por dia, para analisar o desempenho do projeto.
 
-> UR-23 - Como supervisor de projeto, eu desejo que o software me informe os usuários on-line, para supervisionar o trabalho da equipe.
+> UR-23 - Os usuários devem ter a capacidade de acessar e revisar relatórios anteriores, possibilitando a análise do progresso das atividades ao longo do tempo
 
-> UR-24 - Como supervisor de obras, gostaria que a IA me dissesse o andamento do projeto com base nas fotos e informações da obra sem que eu precise visita-la diariamente.
+> UR-24 - O sistema deve oferecer suporte a múltiplos idiomas, garantindo que usuários de diferentes regiões ou nacionalidades possam utilizar o site em seu idioma preferido
 
 
 
@@ -328,57 +328,57 @@
 |Pós-condição|Arquivo salvo pela IA e guardado na pasta do dispositivo para futuros eventos|
 |Efeitos Colaterais|Caso o item seja excluído pelo usuário, A IA não conseguirá restaurar|
 
-|RQF-21|Nome do requisito|
+|RQF-21|Auditoria de Acessos Multinível|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função|Garantir a segurança e rastreabilidade das operações realizadas por diferentes níveis de usuários|
+|Descrição|O sistema deve manter registros detalhados de todos os acessos e manipulações de informações, garantindo a rastreabilidade e segurança das operações realizadas por diferentes níveis de usuários|
+|Entradas|Ações de acesso e manipulação de dados realizadas pelos usuários|
+|Origem|Software BuildApp|
+|Saídas|Registros de auditoria detalhados para análise de segurança|
+|Destino|Diferentes níveis de usuários|
+|Ação|Monitoramento contínuo das atividades dos usuários e registro de eventos relevantes|
+|Pré-condição|Definição clara dos níveis de acesso e permissões dos usuários|
+|Pós-condição|Disponibilidade dos registros de auditoria para fins de segurança e conformidade|
+|Efeitos Colaterais|Aumento do volume de dados armazenados|
 
-|RQF-22|Template|
+|RQF-22|Suporte Multilíngue Integrado|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função|Permitir que o sistema ofereça suporte a múltiplos idiomas, possibilitando que os usuários escolham o idioma de sua preferência para interagir com a plataforma|
+|Descrição|O sistema deve oferecer suporte integrado a múltiplos idiomas, permitindo que os usuários escolham o idioma preferido para interação com a plataforma, garantindo assim uma experiência personalizada e inclusiva|
+|Entradas|Seleção do idioma preferido pelos usuários|
+|Origem|Necessidade dos usuários|
+|Saídas|Interface e conteúdo apresentados no idioma selecionado pelo usuário|
+|Destino|Software BuildApp|
+|Ação|Adaptação dinâmica da interface e conteúdo do sistema com base no idioma escolhido|
+|Pré-condição|Disponibilidade de traduções adequadas para os idiomas suportados|
+|Pós-condição|Experiência consistente e acessível em diferentes idiomas para os usuários|
+|Efeitos Colaterais|O aumento da complexidade do desenvolvimento e manutenção da plataforma, devido à necessidade de gerenciar e atualizar as traduções para cada idioma suportado|
 
-|RQF-23|Nome do requisito|
+|RQF-23|Arquivamento Histórico Escalável|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função|Garantir que o sistema tenha a capacidade de armazenar de forma eficiente e segura um grande volume de dados históricos, como relatórios passados, permitindo o acesso rápido e organizado a essas informações|
+|Descrição|O sistema deve possuir capacidade de armazenamento escalável para garantir o arquivamento eficiente e seguro dos relatórios históricos, permitindo o acesso rápido e organizado às informações passadas|
+|Entradas|Volume crescente de dados históricos a serem arquivados|
+|Origem|Necessidade de garantir que o sistema seja capaz de lidar com o crescente volume de dados históricos a serem arquivados|
+|Saídas|Acesso rápido aos relatórios históricos armazenados|
+|Destino|Software BuildApp|
+|Ação|Implementação de estratégias de arquivamento eficiente e indexação dos dados históricos|
+|Pré-condição|Definição de políticas claras de retenção e arquivamento de dados históricos|
+|Pós-condição|Disponibilidade contínua dos relatórios históricos para consulta e análise|
+|Efeitos Colaterais|Necessidade de expandir a capacidade de armazenamento conforme o volume de dados históricos cresce|
 
-|RQF-24|Nome do requisito|
+|RQF-24|Sistema de Notificações Personalizadas Eficientes|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função|Proporcionar uma experiência de comunicação mais eficaz e personalizada para os usuários do sistema|
+|Descrição|O sistema deve permitir a configuração e entrega eficiente de notificações personalizadas aos usuários, levando em consideração suas preferências individuais e garantindo que as mensagens sejam entregues no momento adequado, contribuindo assim para uma comunicação eficaz|
+|Entradas|Preferências individuais dos usuários em relação às notificações|
+|Origem|Demanda por uma comunicação mais eficaz e personalizada com os usuários da plataforma|
+|Saídas|Entrega oportuna e personalizada das notificações aos destinatários|
+|Destino|Software BuildApp|
+|Ação|Personalização das mensagens com base nas configurações individuais dos usuários e agendamento eficiente das notificações|
+|Pré-condição|Registro preciso das preferências individuais dos usuários em relação às notificações|
+|Pós-condição|Recebimento confiável e relevante das notificações pelos destinatários|
+|Efeitos Colaterais|O excesso de notificações personalizadas pode levar à fadiga do usuário ou até mesmo à perda de interesse na plataforma|
 
 ### Requisitos Não-Funcionais
 > RQNF-01 - A IA deve processar as imagens e gerar o diário de obra em menos de 5 minutos. (Velocidade)
@@ -421,13 +421,13 @@
 
 > RQNF-20 - O sistema deve garantir que as atualizações de status e notificações de envio sejam entregues aos supervisores e partes interessadas em menos de 1 minuto após a submissão dos relatórios, para manter a comunicação eficiente e oportuna. (Eficiência de Comunicação)
 
-> RQNF-21
+> RQNF-21 - Devido ao acesso multinível, o sistema deve implementar medidas de segurança robustas para garantir que apenas usuários autorizados possam acessar e manipular as informações, mantendo a integridade dos dados sensíveis
 
-> RQNF-22
+> RQNF-22 - Para garantir uma experiência consistente em diferentes idiomas, o sistema deve ser capaz de processar e apresentar informações de forma eficiente, independentemente do idioma selecionado pelo usuário
 
-> RQNF-23
+> RQNF-23 - Considerando a necessidade de visualização histórica dos relatórios, o sistema deve ser capaz de lidar com o crescimento contínuo de dados ao longo do tempo, garantindo que a performance não seja comprometida com o acúmulo de informações
 
-> RQNF-24
+> RQNF-24 - As notificações personalizadas devem ser entregues de forma eficaz e oportuna, independentemente da quantidade de usuários e das configurações individuais, garantindo que os alertas sejam úteis e confiáveis para os destinatários
 
 
 ## Matriz de rastreabilidade
@@ -454,10 +454,10 @@
 |RQF-18|||||||||||||||||X||||||||
 |RQF-19||||||||||||||||||||||X|||
 |RQF-20||||||||||||||X|||||||||||
-|RQF-21|||||||||||||||||||||||||
-|RQF-22|||||||||||||||||||||||||
-|RQF-23|||||||||||||||||||||||||
-|RQF-24|||||||||||||||||||||||||
+|RQF-21|||||||||||X||||||||||||||
+|RQF-22|||||||||||||||X||||||||||
+|RQF-23|||||||||||||||||||||||X||
+|RQF-24||||||||||||||||||||||||X|
 |RQNF-01|||||||||||||||||||||||||
 |RQNF-02||X|||||||||||||||||||||||
 |RQNF-03||||||X|||||||||||||||||||
@@ -471,14 +471,14 @@
 |RQNF-11||||||||||||||||X|||||||||
 |RQNF-12||||||||||||||||||||||X|||
 |RQNF-13||||||||||||||X|||||||||||
-|RQNF-14|||||||||||||||||||||||||
+|RQNF-14|||||X||||||||||||||||||||
 |RQNF-15|||||||||||||||||X||||||||
 |RQNF-16||||||||X|||||||||||||||||
 |RQNF-17||||||||||||||||||X|||||||
 |RQNF-18|||||||||||||||||X||||||||
 |RQNF-19|||||||||||X||||||||||||||
 |RQNF-20|||||||||||||||||||X||||||
-|RQNF-21|||||||||||||||||||||||||
-|RQNF-22|||||||||||||||||||||||||
-|RQNF-23|||||||||||||||||||||||||
-|RQNF-24|||||||||||||||||||||||||
+|RQNF-21|||||||||||X||||||||||||||
+|RQNF-22|||||||||||||||X||||||||||
+|RQNF-23|||||||||||||||||||||||X||
+|RQNF-24||||||||||||||||||||||||X|

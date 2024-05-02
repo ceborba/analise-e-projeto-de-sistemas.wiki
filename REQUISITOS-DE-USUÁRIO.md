@@ -276,57 +276,57 @@
 |Pós-condição| Fotos organizadas conforme necessidade do projeto, melhor compreensão das datas e tarefas|
 |Efeitos Colaterais| Melhoria na visualização e entendimento do cronograma do projeto, facilitando a comunicação e o acompanhamento da equipe|
 
-|RQF-17|Nome do requisito|
+|RQF-17|Arquivos Separados|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função|A IA separa arquivos de diferentes áreas|
+|Descrição|A configuração da IA será deslocar arquivos identificados paracada área|
+|Entradas|Ficará em cada pasta cada arquivo para tarefa|
+|Origem|A IA separa os arquivos|
+|Saídas|Poderá achar os arquivos em suas devidas categorias|
+|Destino|Usuário do App|
+|Ação|A IA terá a função de separar os arquivos em cada pasta de sua categoria para facilitar a diferença dos arquivos|
+|Pré-condição|Atividades separadas e salvas em suas respectivas pastas|
+|Pós-condição|Atividades de Curto e Longo prazo feitas|
+|Efeitos Colaterais|Se o usuário mudar o arquivo de lugar, a IA não retornará o arquivo para olugar exato.|
 
-|RQF-18|Nome do requisito|
+|RQF-18|Ensino do sistema|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função|O sistema ensinará como funciona o app|
+|Descrição|O sistema deixará uma IA para dar u m tutorial de cada item|
+|Entradas|Mostrará como funciona cada funcionalidade dos itens|
+|Origem|Sistema|
+|Saídas|Após o tutorial, o uso será normal do sistema|
+|Destino|Cliente novo do BuildApp|
+|Ação|Após o cliente cadastrar no site, a IA automaticamente será ativada para mostrar cada item e como funciona manualmente|
+|Pré-condição|A IA ensinará ao começo do login para conta sem e com plano|
+|Pós-condição|O sistema terá uma opção de tutorial caso o necessário |
+|Efeitos Colaterais|Para contas sem plano, será feito manualmente|
 
-|RQF-19|Nome do requisito|
+|RQF-19|Metas Batidas|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função|A IA avisará sobre o meta ao final do dia|
+|Descrição|A IA manda uma notificação para o Superior para mostrar o desempenho|
+|Entradas|Atividades do dia concluído de cada funcionário|
+|Origem|Sistema|
+|Saídas|Após o numero batido, será programado um novo ao dia seguinte|
+|Destino|Gerente da empresa|
+|Ação|A IA mostrará no sistema o meta de cada dia, e mostrando dados para possível melhoramento na empresa|
+|Pré-condição|Inicio do dia terá novas atividades para concluir o meta|
+|Pós-condição|Final do dia será fechado o possível meta|
+|Efeitos Colaterais|Caso o meta não seja completo, ainda será salvo para análise.|
 
-|RQF-20|Nome do requisito|
+|RQF-20|Arquivos Salvos|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função|A IA salvar automaticamente os arquivos|
+|Descrição|Se a tarefa for feita, a IA salvará os arquivos no dispositivo usado|
+|Entradas|Arquivos feitos salvos no Pc/Celular|
+|Origem|Salvamento de arquivos|
+|Saídas|Poderá visualizar os arquivos futuramente|
+|Destino|Cliente do App|
+|Ação|Quando o usuário concluir o serviço, a IA salvará numa pasta dentro do dispositivo|
+|Pré-condição|Concluir a atividade para ocorrer o download da IA|
+|Pós-condição|Arquivo salvo pela IA e guardado na pasta do dispositivo para futuros eventos|
+|Efeitos Colaterais|Caso o item seja excluído pelo usuário, A IA não conseguirá restaurar|
 
 |RQF-21|Nome do requisito|
 |-|-|
@@ -443,17 +443,17 @@
 |RQF-07||||||||||||||||||||X|||||
 |RQF-08|||||||||||||||||||||X||||
 |RQF-09||||X|||||||||||||||||||||
-|RQF-10||||||||||||||X|||||||||||
+|RQF-10||||||||||||||||||||||||X|
 |RQF-11||||||||||||||||X|||||||||
 |RQF-12||||||||||||||||||||||X|||
 |RQF-13|||||||||||X||||||||||||||
 |RQF-14|||||||||||||||||X||||||||
 |RQF-15||||||||||||||||||X|||||||
 |RQF-16|||||||||||||||||||X||||||
-|RQF-17|||||||||||||||||||||||||
-|RQF-18|||||||||||||||||||||||||
-|RQF-19|||||||||||||||||||||||||
-|RQF-20|||||||||||||||||||||||||
+|RQF-17||||||||X|||||||||||||||||
+|RQF-18|||||||||||||||||X||||||||
+|RQF-19||||||||||||||||||||||X|||
+|RQF-20||||||||||||||X|||||||||||
 |RQF-21|||||||||||||||||||||||||
 |RQF-22|||||||||||||||||||||||||
 |RQF-23|||||||||||||||||||||||||
@@ -470,10 +470,10 @@
 |RQNF-10||||||||||X|||||||||||||||
 |RQNF-11||||||||||||||||X|||||||||
 |RQNF-12||||||||||||||||||||||X|||
-|RQNF-13|||||||||||||||||||||||||
+|RQNF-13||||||||||||||X|||||||||||
 |RQNF-14|||||||||||||||||||||||||
-|RQNF-15|||||||||||||||||||||||||
-|RQNF-16|||||||||||||||||||||||||
+|RQNF-15|||||||||||||||||X||||||||
+|RQNF-16||||||||X|||||||||||||||||
 |RQNF-17||||||||||||||||||X|||||||
 |RQNF-18|||||||||||||||||X||||||||
 |RQNF-19|||||||||||X||||||||||||||

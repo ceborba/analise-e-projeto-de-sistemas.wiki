@@ -224,57 +224,57 @@
 |Pós-condição| Supervisão realizada de forma mais eficiente|
 |Efeitos Colaterais| No processo de recolher todas as informações para enviar ao supervisor a IA ficara indisponível por alguns segundos no servidor do cliente.|
 
-|RQF-13|Nome do requisito|
+|RQF-13|Plano de Assinatura|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função| Plano Corporativo|
+|Descrição| Acesso às funcionalidades essenciais do software|
+|Entradas| Nome de usuário, senha|
+|Origem| Software BuildApp|
+|Saídas| Interface do usuário, dados básicos|
+|Destino| Sistema de banco de dados|
+|Ação| Login do usuário|
+|Pré-condição| Registro válido no sistema|
+|Pós-condição| Acesso autorizado ao sistema|
+|Efeitos Colaterais| Possíveis taxas adicionais por uso avançado|
 
-|RQF-14|Nome do requisito|
+|RQF-14| Tutorial Software/Site|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função| Descreva a função geral do software e do site|
+|Descrição| Fornece uma descrição detalhada de cada item fornecido no site/software|
+|Entradas| Liste quais informações ou ações o usuário precisa fornecer para usar cada item|
+|Origem| Software BuildApp|
+|Saídas| Software BuildApp|
+|Destino| Descreve onde as informações ou ações inseridas pelos usuários serão armazenadas ou para onde serão direcionadas dentro do software|
+|Ação| Descreve passo a passo como os usuários devem interagir com cada item|
+|Pré-condição| Conexão à internet e acesso ao software|
+|Pós-condição| Conseguirá dar play no video tutorial|
+|Efeitos Colaterais| Aumento da eficiência no gerenciamento de tarefas|
 
-|RQF-15|Nome do requisito|
+|RQF-15| Diário de envio para supervisão|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função| Permitir que o usuário envie os diários aos supervisores|
+|Descrição| Envio de diários aos supervisores no software|
+|Entradas| Acesso ao software|
+|Origem| Software BuildApp|
+|Saídas| Confirmação de envio, notificações aos supervisores|
+|Destino| Supervisores designados|
+|Ação| Selecionar diários, escolher supervisores, enviar diários|
+|Pré-condição| Diários prontos, permissões adequadas, conexão com o software|
+|Pós-condição| Diários enviados corretamente, supervisores notificados|
+|Efeitos Colaterais| Melhoria na comunicação e eficiência operacional|
 
-|RQF-16|Nome do requisito|
+|RQF-16|Organizador de fotos|
 |-|-|
-|Função| Sincronizar mídia de dispositivo móvel|
-|Descrição||
-|Entradas||
-|Origem||
-|Saídas||
-|Destino||
-|Ação||
-|Pré-condição||
-|Pós-condição||
-|Efeitos Colaterais||
+|Função| Permitir que o supervisor do projeto organize fotos para melhor entendimento das datas e tarefas|
+|Descrição| O Supervisor do projeto conseguirá organizar melhor as fotos para sua equipe.|
+|Entradas| Software BuildApp|
+|Origem| Software BuildApp|
+|Saídas| Fotos organizadas por data ou tarefa, melhor compreensão visual das atividades|
+|Destino| Todos os membros da equipe do projeto|
+|Ação| Acessar a opção de organização de fotos, criar categorias ou pastas, mover fotos para categorias correspondentes|
+|Pré-condição| Acesso  internet e licença do software.|
+|Pós-condição| Fotos organizadas conforme necessidade do projeto, melhor compreensão das datas e tarefas|
+|Efeitos Colaterais| Melhoria na visualização e entendimento do cronograma do projeto, facilitando a comunicação e o acompanhamento da equipe|
 
 |RQF-17|Nome do requisito|
 |-|-|

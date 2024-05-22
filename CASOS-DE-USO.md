@@ -18,7 +18,7 @@
 
 | Passo | Ação |
 |-|-|
-| 1 | O usuário faz login no software através da tela de acesso.|
+| 1 | O usuário faz a autenticação no software através da tela de acesso.|
 | 2 | Escolhe a função criar novo cronograma.|
 | 3 | Seleciona o tipo de cronograma desejado.|
 | 4 | Insere as tarefas a serem realizadas.|
@@ -36,4 +36,9 @@
 | 5.1 | O usuário designa datas passadas| 
 | 5.2 | Uma mensagem de texto é gerada pedindo a mudança para uma data posterior a atual.|
 | 5.3 | O usuário designa datas novas com período à frente da data atual.| 
+
+# Diagrama de Casos de Uso
+
+![Blank diagram (2)](https://github.com/ceborba/analise-e-projeto-de-sistemas/assets/168678938/f0b1f287-4a9b-4ab5-b476-3aa702f0b539)
+
 

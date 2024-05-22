@@ -1,9 +1,7 @@
-# CASOS DE USO
-
-## Requisitos funcionais
+# Requisitos funcionais
 > * Requisito A.1: O sistema irá permitir que o usuário possa fazer um cronograma para controle de atividade a serem feitas, desde que tenham atividades que o mesmo irá colocar no sistema para ser a base desse cronograma
 
-## Descrição dos casos de uso
+# Descrição dos casos de uso
 |UC-001|Cronograma de atividades|
 |-|-|
 |Requisitos Relacionados| Requisito A.1 |
@@ -16,7 +14,7 @@
 |Gatilho| Selecionar a opção criar cronograma.|
 |Casos Incluídos| Nenhum.|
 
-###  Fluxo Principal
+##  Fluxo Principal
 
 | Passo | Ação |
 |-|-|
@@ -27,7 +25,7 @@
 | 5 | Designa datas para a realização.| 
 | 6 | O usuário finaliza o cronograma ao clicar em "finalizar"|
 
-### Fluxo Alternativo
+## Fluxo Alternativo
 
 | Passo | Ação |
 |-|-|

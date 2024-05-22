@@ -3,6 +3,8 @@
 
 > * Requisito A.2: O usuário deverá poder separar os arquivos em áreas específicas dentro do software para melhor organização, desde que estas áreas tenham sido criadas e tenha arquivos para separar por tarefa.
 
+> * Requisito A.3: Permitir que os usuários adicionem comentários e notas às fotos enviadas para o sistema, melhorando a documentação das tarefas e a comunicação entre os membros da equipe.
+
 # Descrições dos casos de uso
 |UC-001|Cronograma de atividades|
 |-|-|
@@ -28,6 +30,17 @@
 |Gatilho| O usuário usar o sistema para selecionar os arquivos. |
 |Casos Incluídos| Nenhum.|
 
+|UC-003|Adicionar Comentários e Notas|
+|-|-|
+|Requisitos Relacionados| Requisito A.3 |
+|Descrição Detalhada| Este caso de uso permite aos usuários inserir comentários e notas em fotos enviadas para o sistema, fornecendo informações adicionais sobre as tarefas. Isso melhora a documentação das atividades e a comunicação entre os membros da equipe.|
+|Pré-Condições| Sistema online; Foto da tarefa disponível.|
+|Pós-Condição de Sucesso| Foto com comentários/notas adicionadas é enviada com sucesso e armazenada no sistema.|
+|Pós-Condição de Falha| Comentários/notas não são adicionados à foto. O usuário é notificado sobre a falha e a foto original permanece sem modificações.|
+|Atores Principais| Engenheiros de obra; Colaboradores da equipe de construção.|
+|Atores Secundários| Administradores do sistema.|
+|Gatilho| O usuário seleciona a opção de adicionar comentários e notas a uma foto da tarefa no sistema. |
+|Casos Incluídos| Nenhum.|
 
 ##  Fluxos Principais
 
@@ -50,6 +63,17 @@
 | 3 | a IA moverá cada arquivo para sua pasta correspondida.|
 | 4 | O usuário entrará em cada pasta para realizar as tarefas.|
 | 5 | O usuário terminará todas as atividades do dia.| 
+
+### UC-003: Adicionar Comentários e Notas
+
+| Passo | Ação |
+|-|-|
+| 1 | O usuário acessa o sistema online e seleciona a tarefa relevante.|
+| 2 | O usuário escolhe a foto da tarefa para adicionar comentários/notas.|
+| 3 | O sistema apresenta uma interface para inserção de comentários/notas.|
+| 4 | O usuário insere o texto do comentário/nota e confirma a operação.|
+| 5 | O sistema valida as entradas e adiciona os comentários/notas à foto.|
+| 6 | O sistema armazena a foto com os comentários/notas e notifica o usuário sobre o sucesso da operação.|
 
 ## Fluxo Alternativo
 
@@ -76,6 +100,21 @@
 | 5.1 | O usuário faz apenas uma pasta.|
 | 5.2 | A IA irá alertar que existe apenas uma pasta e não tem outro local para mover.|
 
+### UC-003: Adicionar Comentários e Notas.
+| Passo | Ação |
+|-|-|
+| 1.1 | O sistema está offline ou inacessível.|
+| 1.2 | O usuário recebe uma mensagem de erro indicando a indisponibilidade do sistema. O usuário tenta novamente acessar o sistema mais tarde ou contata o suporte técnico.|
+| 2.1 | A foto da tarefa não está disponível.|
+| 2.2 | O sistema notifica o usuário sobre a ausência da foto. O usuário seleciona outra foto ou tenta novamente mais tarde.|
+| 3.1 | A interface de inserção de comentários/notas não carrega corretamente.|
+| 3.2 | O sistema notifica o usuário sobre o problema na interface. O usuário recarrega a página ou contata o suporte técnico.|
+| 4.1 | O texto do comentário/nota está vazio ou inválido.|
+| 4.2 | O sistema solicita ao usuário que insira informações válidas. O usuário corrige o texto do comentário/nota e tenta novamente.|
+| 5.1 | Ocorre um erro ao adicionar os comentários/notas à foto.|
+| 5.2 | O sistema notifica o usuário sobre a falha na operação. O usuário tenta novamente ou contata o suporte técnico.|
+| 6.1 | Ocorre um erro ao armazenar a foto com os comentários/notas.|
+| 6.2 | O sistema notifica o usuário sobre a falha no armazenamento. A foto original permanece sem modificações e o usuário tenta novamente ou contata o suporte técnico.|
 
 # Diagrama de Casos de Uso
 

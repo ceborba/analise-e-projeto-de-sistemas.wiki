@@ -44,7 +44,7 @@
 
 ##  Fluxos Principais
 
-### UC-001: Cronograma de atividades.
+**UC-001: Cronograma de atividades.**
 | Passo | Ação |
 |-|-|
 | 1 | O usuário faz a autenticação no software através da tela de acesso.|
@@ -54,7 +54,7 @@
 | 5 | Designa datas para a realização.| 
 | 6 | O usuário finaliza o cronograma ao clicar em "finalizar"|
 
-### UC-002: Separar Arquivos
+**UC-002: Separar Arquivos**
 
 | Passo | Ação |
 |-|-|
@@ -64,7 +64,7 @@
 | 4 | O usuário entrará em cada pasta para realizar as tarefas.|
 | 5 | O usuário terminará todas as atividades do dia.| 
 
-### UC-003: Adicionar Comentários e Notas
+**UC-003: Adicionar Comentários e Notas**
 
 | Passo | Ação |
 |-|-|
@@ -75,9 +75,9 @@
 | 5 | O sistema valida as entradas e adiciona os comentários/notas à foto.|
 | 6 | O sistema armazena a foto com os comentários/notas e notifica o usuário sobre o sucesso da operação.|
 
-## Fluxo Alternativo
+## Fluxos Alternativos
 
-### UC-001: Cronograma de atividades.
+**UC-001: Cronograma de atividades.**
 | Passo | Ação |
 |-|-|
 | 1.1 | O usuário esquece a senha.|
@@ -88,7 +88,7 @@
 | 5.2 | Uma mensagem de texto é gerada pedindo a mudança para uma data posterior a atual.|
 | 5.3 | O usuário designa datas novas com período à frente da data atual.| 
 
-### UC-002: Separar Arquivos.
+**UC-002: Separar Arquivos.**
 | Passo | Ação |
 |-|-|
 | 1.1 | O usuário não pagou a mensalidade.|
@@ -100,7 +100,7 @@
 | 5.1 | O usuário faz apenas uma pasta.|
 | 5.2 | A IA irá alertar que existe apenas uma pasta e não tem outro local para mover.|
 
-### UC-003: Adicionar Comentários e Notas.
+**UC-003: Adicionar Comentários e Notas.**
 | Passo | Ação |
 |-|-|
 | 1.1 | O sistema está offline ou inacessível.|

@@ -61,7 +61,7 @@
 |Gatilho| Necessidade de um software de Gestão de Tarefas.|
 |Casos Incluídos| Nenhum.|
 
-|UC-005|Upload de imagens no Diário de Obra|
+|UC-005|Realizar Diário de Obra|
 |-|-|
 |Requisitos Relacionados| Requisito A.5 |
 |Descrição Detalhada| O sistema deve permitir que o usuário faça o diário de obra e selecione imagens para realizar o mesmo, possui a função automática onde a IA irá fazer o diário de obra apenas utilizando as informações da imagem enviada.|
@@ -128,7 +128,7 @@
 | 4 | Assiste o tutorial de como utilizar a plataforma.|
 | 5 | O Sistema está pronto para uso e com os acessos definidos pelo plano escolhido.|
 
-**UC-005: Upload de Imagens no Diário de Obra**
+**UC-005: Realizar Diário de Obra**
 
 | Passo | Ação |
 |-|-|
@@ -200,7 +200,7 @@
 | 4.1 | Necessidade de Treinamento Adicional|
 | 4.2 | Cliente contata o suporte para receber treinamento especial.| 
 
-**UC-005: Upload de Imagens no Diário de Obra**
+**UC-005: Realizar Diário de Obra**
 | Passo | Ação |
 |-|-|
 | 3.1 | O usuário não possui nenhuma foto disponível.|

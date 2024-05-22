@@ -7,6 +7,9 @@
 
 > * Requisito A.4: O sistema permitirá que o usuário selecione o plano de assinatura que melhor se adapte às suas necessidades. Após a assinatura, o usuário terá acesso a todas as funcionalidades disponíveis no plano escolhido dentro do aplicativo BuildApp.
 
+> * Requisito A.5: O sistema deve permitir que o usuário faça o diário de obra e selecione imagens para realizar o mesmo, possui a função automática onde a IA irá fazer o diário de obra apenas utilizando as informações da imagem enviada.
+
+
 # Descrições dos casos de uso
 |UC-001|Cronograma de atividades|
 |-|-|
@@ -56,6 +59,18 @@
 |Gatilho| Necessidade de um software de Gestão de Tarefas.|
 |Casos Incluídos| Nenhum.|
 
+|UC-005|Upload de imagens no Diário de Obra|
+|-|-|
+|Requisitos Relacionados| Requisito A.5 |
+|Descrição Detalhada| O sistema deve permitir que o usuário faça o diário de obra e selecione imagens para realizar o mesmo, possui a função automática onde a IA irá fazer o diário de obra apenas utilizando as informações da imagem enviada.|
+|Pré-Condições| O colaborador deve estar autenticado no sistema - Deve possuir  as fotos da atividade.|
+|Pós-Condição de Sucesso| A imagem é devidamente carregada e registrada no diário de obra.|
+|Pós-Condição de Falha| A imagem não é carregada ou registrada corretamente no diário de obra.|
+|Atores Principais| Usuário.|
+|Atores Secundários| IA.|
+|Gatilho| Necessidade do colaborador de registrar visualmente uma atividade no diário de obra.|
+|Casos Incluídos| Nenhum.|
+
 ##  Fluxos Principais
 
 **UC-001: Cronograma de atividades.**
@@ -98,6 +113,18 @@
 | 3 | Faz o pagamento do plano que escolheu.|
 | 4 | Assiste o tutorial de como utilizar a plataforma.|
 | 5 | O Sistema está pronto para uso e com os acessos definidos pelo plano escolhido.|
+
+**UC-005: Upload de Imagens no Diário de Obra**
+
+| Passo | Ação |
+|-|-|
+| 1 | O colaborador acessa a funcionalidade de upload de imagens no diário de obra..|
+| 2 | O sistema exibe a interface para seleção de imagens.|
+| 3 | O colaborador seleciona a imagem desejada em seu dispositivo.|
+| 4 | O sistema verifica se a imagem selecionada está em um formato suportado.|
+| 5 | O colaborador confirma a seleção da imagem.|
+| 6 | O sistema faz o upload da imagem para o servidor.|
+| 7 | O sistema associa a imagem ao registro correspondente no diário de obra.|
 
 ## Fluxos Alternativos
 
@@ -148,6 +175,24 @@
 | 3.3 | Efetua o pagamento novamente.|
 | 4.1 | Necessidade de Treinamento Adicional|
 | 4.2 | Cliente contata o suporte para receber treinamento especial.| 
+
+**UC-005: Upload de Imagens no Diário de Obra**
+| Passo | Ação |
+|-|-|
+| 1.1 | O colaborador acessa a funcionalidade de upload de imagens no diário de obra.|
+| 2.1 | O sistema exibe a interface para seleção de imagens.|
+| 3.1 | O colaborador seleciona a imagem desejada em seu dispositivo.|
+| 4.1 | O sistema verifica se a imagem selecionada está em um formato suportado.|
+| 4.2 | Se a imagem não estiver em um formato suportado, o sistema exibe uma mensagem de erro.| 
+| 4.3 | O colaborador pode selecionar outra imagem ou cancelar o processo de upload.| 
+| 5.1 | O colaborador confirma a seleção da imagem.| 
+| 6.1 | O sistema faz o upload da imagem para o servidor.| 
+| 6.2 | Se houver uma interrupção na conexão durante o upload, o sistema exibe uma mensagem de erro e permite ao colaborador tentar novamente.| 
+| 7.1 | O sistema tenta associar a imagem ao registro correspondente no diário de obra.|
+| 7.2 | Se houver algum problema na associação da imagem, o sistema exibe uma mensagem de erro e registra a falha.| 
+| 7.3 | O colaborador pode tentar associar a imagem novamente ou reportar o problema ao administrador.|  
+| 8.1 | O sistema informa ao colaborador que o upload foi concluído com sucesso e a imagem está disponível no diário de obra.|  
+
 
 
 

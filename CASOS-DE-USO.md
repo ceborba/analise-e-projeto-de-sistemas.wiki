@@ -76,13 +76,13 @@
 |UC-006|Dashboard de Resumo de Tarefas.|
 |-|-|
 |Requisitos Relacionados| Requisito A.6 |
-|Descrição Detalhada| Iria servir para tirar foto da etapa concluída sendo enviada para IA analisar, assim facilitando o diário de obras.|
-|Pré-Condições| Etapa ser concluída e acesso à câmera liberado para que o colaborador possa tirar a foto.|
-|Pós-Condição de Sucesso| A Foto tirada e enviada para IA.|
-|Pós-Condição de Falha| Após a análise a IA não aceitar a foto da etapa concluída.|
-|Atores Principais| Usuário.|
+|Descrição Detalhada| Tabela com resumo das tarefas a serem feitas e descrição, como também das já realizadas, fotos e descrição do que foi feito, feito automaticamente pela IA.|
+|Pré-Condições| Tarefas inseridas; Imagens inseridas|
+|Pós-Condição de Sucesso| Dashboard pronto com resumo das tarefas.|
+|Pós-Condição de Falha| Após a análise a IA não encontrar tarefas e cancelar o dashboard.|
+|Atores Principais| Supervisor.|
 |Atores Secundários| IA.|
-|Gatilho| Tirar a foto.|
+|Gatilho| Necessidade de supervisionar o andamento das tarefas.|
 |Casos Incluídos| Nenhum.|
 
 ##  Fluxos Principais
@@ -132,24 +132,23 @@
 
 | Passo | Ação |
 |-|-|
-| 1 | O colaborador acessa a funcionalidade de upload de imagens no diário de obra.|
+| 1 | O usuário acessa a funcionalidade de upload de imagens no diário de obra.|
 | 2 | O sistema exibe a interface para seleção de imagens.|
-| 3 | O colaborador seleciona a imagem desejada em seu dispositivo.|
+| 3 | O usuário seleciona a imagem desejada em seu dispositivo.|
 | 4 | O sistema verifica se a imagem selecionada está em um formato suportado.|
-| 5 | O colaborador confirma a seleção da imagem.|
+| 5 | A IA analisa a imagem e constrói o diário de obra.|
 | 6 | O sistema faz o upload da imagem para o servidor.|
-| 7 | O sistema associa a imagem ao registro correspondente no diário de obra.|
+| 7 | O usuário finaliza a operação.|
 
 **UC-006: Dashboard de Resumo de Tarefas**
 
 | Passo | Ação |
 |-|-|
-| 1 | Colaborador finalizar a etapa da obra.|
-| 2 | Permitir acesso a câmera.|
-| 3 | Tirar a foto da etapa concluída.|
-| 4 | Enviar para IA.|
-| 5 | IA irá analisar a imagem.|
-| 6 | IA irá envia a imagem para a pasta que corresponde ao diário de obras.|
+| 1 | Supervisor solicita um dashboard.|
+| 2 | A IA detecta as tarefas.|
+| 3 | As resume de maneira simples.|
+| 4 | Monta de forma com que seja cronológico.|
+| 5 | Apresenta o dashboard.|
 
 ## Fluxos Alternativos
 
@@ -204,19 +203,12 @@
 **UC-005: Upload de Imagens no Diário de Obra**
 | Passo | Ação |
 |-|-|
-| 1.1 | O colaborador acessa a funcionalidade de upload de imagens no diário de obra.|
-| 2.1 | O sistema exibe a interface para seleção de imagens.|
-| 3.1 | O colaborador seleciona a imagem desejada em seu dispositivo.|
-| 4.1 | O sistema verifica se a imagem selecionada está em um formato suportado.|
-| 4.2 | Se a imagem não estiver em um formato suportado, o sistema exibe uma mensagem de erro.| 
-| 4.3 | O colaborador pode selecionar outra imagem ou cancelar o processo de upload.| 
-| 5.1 | O colaborador confirma a seleção da imagem.| 
-| 6.1 | O sistema faz o upload da imagem para o servidor.| 
-| 6.2 | Se houver uma interrupção na conexão durante o upload, o sistema exibe uma mensagem de erro e permite ao colaborador tentar novamente.| 
-| 7.1 | O sistema tenta associar a imagem ao registro correspondente no diário de obra.|
-| 7.2 | Se houver algum problema na associação da imagem, o sistema exibe uma mensagem de erro e registra a falha.| 
-| 7.3 | O colaborador pode tentar associar a imagem novamente ou reportar o problema ao administrador.|  
-| 8.1 | O sistema informa ao colaborador que o upload foi concluído com sucesso e a imagem está disponível no diário de obra.|  
+| 3.1 | O usuário não possui nenhuma foto disponível.|
+| 3.2 | O usuário deve procurar fotos no dispostivo e fazer upload.|
+| 4.1 | Imagem fora dos formatos suportados.| 
+| 4.2 | Reenviar imagem no formato correto.|
+| 7.1 | O usuário não aprova o diário de obra.|
+| 7.2 | Solicitar para a IA gerar novamente.|
 
 **UC-006: Dashboard de Resumo de Tarefas**
 | Passo | Ação |

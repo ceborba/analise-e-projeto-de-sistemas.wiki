@@ -5,6 +5,8 @@
 
 > * Requisito A.3: Permitir que os usuários adicionem comentários e notas às fotos enviadas para o sistema, melhorando a documentação das tarefas e a comunicação entre os membros da equipe.
 
+> * Requisito A.4: O sistema permitirá que o usuário selecione o plano de assinatura que melhor se adapte às suas necessidades. Após a assinatura, o usuário terá acesso a todas as funcionalidades disponíveis no plano escolhido dentro do aplicativo BuildApp.
+
 # Descrições dos casos de uso
 |UC-001|Cronograma de atividades|
 |-|-|
@@ -42,6 +44,18 @@
 |Gatilho| O usuário seleciona a opção de adicionar comentários e notas a uma foto da tarefa no sistema. |
 |Casos Incluídos| Nenhum.|
 
+|UC-004|Assinar Planos|
+|-|-|
+|Requisitos Relacionados| Requisito A.4 |
+|Descrição Detalhada| Quem contratar os serviços do software BuildApp terá três opções de assinatura e poderá escolher a que melhor se adapta às suas necessidades, definindo as funções que irá utilizar.|
+|Pré-Condições| Entrar no site/app da BuildPro.|
+|Pós-Condição de Sucesso| O usuário estará apto para utilizar os recursos do BuildApp.|
+|Pós-Condição de Falha| O usuário terá o seu acesso negado na plataforma do BuildApp.|
+|Atores Principais| Clientes|
+|Atores Secundários| Equipe de Suporte ao cliente.|
+|Gatilho| Necessidade de um software de Gestão de Tarefas.|
+|Casos Incluídos| Nenhum.|
+
 ##  Fluxos Principais
 
 **UC-001: Cronograma de atividades.**
@@ -74,6 +88,16 @@
 | 4 | O usuário insere o texto do comentário/nota e confirma a operação.|
 | 5 | O sistema valida as entradas e adiciona os comentários/notas à foto.|
 | 6 | O sistema armazena a foto com os comentários/notas e notifica o usuário sobre o sucesso da operação.|
+
+**UC-004: Assinar Planos**
+
+| Passo | Ação |
+|-|-|
+| 1 | O cliente acessa a plataforma.|
+| 2 | Escolhe o plano que melhor o atende.|
+| 3 | Faz o pagamento do plano que escolheu.|
+| 4 | Assiste o tutorial de como utilizar a plataforma.|
+| 5 | O Sistema está pronto para uso e com os acessos definidos pelo plano escolhido.|
 
 ## Fluxos Alternativos
 
@@ -115,6 +139,17 @@
 | 5.2 | O sistema notifica o usuário sobre a falha na operação. O usuário tenta novamente ou contata o suporte técnico.|
 | 6.1 | Ocorre um erro ao armazenar a foto com os comentários/notas.|
 | 6.2 | O sistema notifica o usuário sobre a falha no armazenamento. A foto original permanece sem modificações e o usuário tenta novamente ou contata o suporte técnico.|
+
+**UC-004: Assinar planos.**
+| Passo | Ação |
+|-|-|
+| 3.1 | Problemas no Pagamento.|
+| 3.2 | Cliente recebe uma notificação sobre a falha no pagamento.|
+| 3.3 | Efetua o pagamento novamente.|
+| 4.1 | Necessidade de Treinamento Adicional|
+| 4.2 | Cliente contata o suporte para receber treinamento especial.| 
+
+
 
 # Diagrama de Casos de Uso
 

@@ -153,7 +153,8 @@
 
 # Diagrama de Casos de Uso
 
-![Blank diagram (5)](https://github.com/ceborba/analise-e-projeto-de-sistemas/assets/168678938/c6596515-ac84-49ec-958a-c728438acb48)
+![Blank diagram (6)](https://github.com/ceborba/analise-e-projeto-de-sistemas/assets/168678938/3af9ce49-1b43-4052-9c00-7129148cbced)
+
 
 
 

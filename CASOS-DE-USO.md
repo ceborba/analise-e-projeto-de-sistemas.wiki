@@ -9,6 +9,8 @@
 
 > * Requisito A.5: O sistema deve permitir que o usuário faça o diário de obra e selecione imagens para realizar o mesmo, possui a função automática onde a IA irá fazer o diário de obra apenas utilizando as informações da imagem enviada.
 
+> * Requisito A.6: O sistema deve permitir que o usuário tenha o Dashboard de resumo de tarefas.
+
 
 # Descrições dos casos de uso
 |UC-001|Cronograma de atividades|
@@ -71,6 +73,18 @@
 |Gatilho| Necessidade do colaborador de registrar visualmente uma atividade no diário de obra.|
 |Casos Incluídos| Nenhum.|
 
+|UC-005|Upload de imagens no Diário de Obra|
+|-|-|
+|Requisitos Relacionados| Requisito A.6 |
+|Descrição Detalhada| Iria servir para tirar foto da etapa concluída sendo enviada para IA analisar, assim facilitando o diário de obras.|
+|Pré-Condições| Etapa ser concluída e acesso à câmera liberado para que o colaborador possa tirar a foto.|
+|Pós-Condição de Sucesso| A Foto tirada e enviada para IA.|
+|Pós-Condição de Falha| Após a análise a IA não aceitar a foto da etapa concluída.|
+|Atores Principais| Usuário.|
+|Atores Secundários| IA.|
+|Gatilho| Tirar a foto.|
+|Casos Incluídos| Nenhum.|
+
 ##  Fluxos Principais
 
 **UC-001: Cronograma de atividades.**
@@ -118,13 +132,24 @@
 
 | Passo | Ação |
 |-|-|
-| 1 | O colaborador acessa a funcionalidade de upload de imagens no diário de obra..|
+| 1 | O colaborador acessa a funcionalidade de upload de imagens no diário de obra.|
 | 2 | O sistema exibe a interface para seleção de imagens.|
 | 3 | O colaborador seleciona a imagem desejada em seu dispositivo.|
 | 4 | O sistema verifica se a imagem selecionada está em um formato suportado.|
 | 5 | O colaborador confirma a seleção da imagem.|
 | 6 | O sistema faz o upload da imagem para o servidor.|
 | 7 | O sistema associa a imagem ao registro correspondente no diário de obra.|
+
+**UC-006: Dashboard de Resumo de Tarefas**
+
+| Passo | Ação |
+|-|-|
+| 1 | Colaborador finalizar a etapa da obra.|
+| 2 | Permitir acesso a câmera.|
+| 3 | Tirar a foto da etapa concluída.|
+| 4 | Enviar para IA.|
+| 5 | IA irá analisar a imagem.|
+| 6 | IA irá envia a imagem para a pasta que corresponde ao diário de obras.|
 
 ## Fluxos Alternativos
 
@@ -192,6 +217,18 @@
 | 7.2 | Se houver algum problema na associação da imagem, o sistema exibe uma mensagem de erro e registra a falha.| 
 | 7.3 | O colaborador pode tentar associar a imagem novamente ou reportar o problema ao administrador.|  
 | 8.1 | O sistema informa ao colaborador que o upload foi concluído com sucesso e a imagem está disponível no diário de obra.|  
+
+**UC-006: Dashboard de Resumo de Tarefas**
+| Passo | Ação |
+|-|-|
+| 2.1 | Câmera negar tentativa de acesso.|
+| 2.2 | Colaborador entrará em contato com o suporte que irá lhe auxiliar a realizar o desbloqueio da camêra para o BuildApp.|
+| 3.1 | Colaborador não tirar a foto da etapa.|
+| 3.2 | Aplicativo enviará uma notificação sobre a falta da foto.|
+| 4.1 | Colaborador erra o destino da foto.|
+| 4.2 | Receberá uma mensagem de erro e informando onde o colaborador deve enviar a foto.|
+| 5.1 | IA não aceita a foto.| 
+| 5.2 | IA descarta a imagem e solicita outra.| 
 
 
 

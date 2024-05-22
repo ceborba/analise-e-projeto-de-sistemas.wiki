@@ -71,7 +71,7 @@
 |Atores Principais| Usuário.|
 |Atores Secundários| IA.|
 |Gatilho| Necessidade do colaborador de registrar visualmente uma atividade no diário de obra.|
-|Casos Incluídos| Nenhum.|
+|Casos Estendidos| UC-005.|
 
 |UC-006|Dashboard de Resumo de Tarefas.|
 |-|-|

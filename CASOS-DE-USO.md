@@ -213,14 +213,10 @@
 **UC-006: Dashboard de Resumo de Tarefas**
 | Passo | Ação |
 |-|-|
-| 2.1 | Câmera negar tentativa de acesso.|
-| 2.2 | Colaborador entrará em contato com o suporte que irá lhe auxiliar a realizar o desbloqueio da camêra para o BuildApp.|
-| 3.1 | Colaborador não tirar a foto da etapa.|
-| 3.2 | Aplicativo enviará uma notificação sobre a falta da foto.|
-| 4.1 | Colaborador erra o destino da foto.|
-| 4.2 | Receberá uma mensagem de erro e informando onde o colaborador deve enviar a foto.|
-| 5.1 | IA não aceita a foto.| 
-| 5.2 | IA descarta a imagem e solicita outra.| 
+| 2.1 | IA nao encontra tarefa alguma.|
+| 2.2 | Avisa o supervisor através de uma mensagem.|
+| 4.1 | Datas das tarefas não inseridas|
+| 4.2 | Solicita para que o supervisor reveja as datas e prazos.|
 
 
 

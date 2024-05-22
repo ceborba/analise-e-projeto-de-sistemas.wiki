@@ -73,7 +73,7 @@
 |Gatilho| Necessidade do colaborador de registrar visualmente uma atividade no diário de obra.|
 |Casos Incluídos| Nenhum.|
 
-|UC-005|Dashboard de Resumo de Tarefas.|
+|UC-006|Dashboard de Resumo de Tarefas.|
 |-|-|
 |Requisitos Relacionados| Requisito A.6 |
 |Descrição Detalhada| Iria servir para tirar foto da etapa concluída sendo enviada para IA analisar, assim facilitando o diário de obras.|

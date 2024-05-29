@@ -10,7 +10,7 @@
 |Pós-Condição de Sucesso | O usuário terá um cronograma totalmente organizado|
 |Pós-Condição de Falha| Rejeita a data inserida.|
 |Atores Principais| Gerente de Projeto|
-|Atores Secundários| Sistema BuildApp|
+|Atores Secundários| Nenhum.|
 |Gatilho| Selecionar a opção criar cronograma.|
 |Casos Incluídos| Nenhum.|
 
@@ -51,7 +51,7 @@
 |Pós-Condição de Sucesso | Terá os Arquivos em cada área correspondida.|
 |Pós-Condição de Falha| A IA irá cancelar o processo e irá solicitar que o usuário selecione os arquivos novamente.|
 |Atores Principais| Usuário do Aplicativo.|
-|Atores Secundários| IA do aplicativo.|
+|Atores Secundários| Nenhum.|
 |Gatilho| O usuário usar o sistema para selecionar os arquivos. |
 |Casos Incluídos| Nenhum.|
 
@@ -91,8 +91,8 @@
 |Pré-Condições| Sistema online; Foto da tarefa disponível.|
 |Pós-Condição de Sucesso| Foto com comentários/notas adicionadas é enviada com sucesso e armazenada no sistema.|
 |Pós-Condição de Falha| Comentários/notas não são adicionados à foto. O usuário é notificado sobre a falha e a foto original permanece sem modificações.|
-|Atores Principais| Engenheiros de obra; Colaboradores da equipe de construção.|
-|Atores Secundários| Administradores do sistema.|
+|Atores Principais| Usuário, gerente de projetos e supervisores.|
+|Atores Secundários| Nenhum.|
 |Gatilho| O usuário seleciona a opção de adicionar comentários e notas a uma foto da tarefa no sistema. |
 |Casos Incluídos| Nenhum.|
 
@@ -139,7 +139,7 @@
 |Pós-Condição de Sucesso| O usuário estará apto para utilizar os recursos do BuildApp.|
 |Pós-Condição de Falha| O usuário terá o seu acesso negado na plataforma do BuildApp.|
 |Atores Principais| Clientes|
-|Atores Secundários| Equipe de Suporte ao cliente.|
+|Atores Secundários| Nenhum.|
 |Gatilho| Necessidade de um software de Gestão de Tarefas.|
 |Casos Incluídos| Nenhum.|
 
@@ -178,7 +178,7 @@
 |Pós-Condição de Sucesso| A imagem é devidamente carregada e registrada no diário de obra.|
 |Pós-Condição de Falha| A imagem não é carregada ou registrada corretamente no diário de obra.|
 |Atores Principais| Usuário.|
-|Atores Secundários| IA.|
+|Atores Secundários| Nenhum.|
 |Gatilho| Necessidade do colaborador de registrar visualmente uma atividade no diário de obra.|
 |Casos Estendidos| UC-005.|
 
@@ -219,7 +219,7 @@
 |Pós-Condição de Sucesso| Dashboard pronto com resumo das tarefas.|
 |Pós-Condição de Falha| Após a análise a IA não encontrar tarefas e cancelar o dashboard.|
 |Atores Principais| Supervisor.|
-|Atores Secundários| IA.|
+|Atores Secundários| Nenhum.|
 |Gatilho| Necessidade de supervisionar o andamento das tarefas.|
 |Casos Incluídos| Nenhum.|
 

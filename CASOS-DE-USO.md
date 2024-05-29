@@ -1,20 +1,20 @@
-# Requisitos funcionais
+# Requisito funcional
 > * Requisito A.1: O sistema irá permitir que o usuário possa fazer um cronograma para controle de atividade a serem feitas, desde que tenham atividades que o mesmo irá colocar no sistema para ser a base desse cronograma
 
-# Descrições dos casos de uso
+# Descrição do caso de uso
 |UC-001|Cronograma de atividades|
 |-|-|
 |Requisitos Relacionados| Requisito A.1 |
 |Descrição Detalhada| O usuário terá a opção de criar um cronograma para controlar e monitorar as atividades a serem feitas e definir prazos para elas, afim de ter maior organização e entendimento do seu time para com o projeto.|
 |Pré-Condições| - O usuário deve possuir um plano ativo no BuildApp; Deve registrar as tarefas a serem realizadas.|
 |Pós-Condição de Sucesso | O usuário terá um cronograma totalmente organizado|
-|Pós-Condição de Falha| Caso insira datas erradas da do projeto, haverá conflito de datas podendo gerar desentendimentos.|
+|Pós-Condição de Falha| Rejeita a data inserida.|
 |Atores Principais| Gerente de Projeto|
 |Atores Secundários| Sistema BuildApp|
 |Gatilho| Selecionar a opção criar cronograma.|
 |Casos Incluídos| Nenhum.|
 
-##  Fluxos Principais
+##  Fluxo Principal 
 
 **UC-001: Cronograma de atividades.**
 | Passo | Ação |
@@ -26,7 +26,7 @@
 | 5 | Designa datas para a realização.| 
 | 6 | O usuário finaliza o cronograma ao clicar em "finalizar"|
 
-## Fluxos Alternativos
+## Fluxo Alternativo
 
 **UC-001: Cronograma de atividades.**
 | Passo | Ação |
@@ -39,10 +39,10 @@
 | 5.2 | Uma mensagem de texto é gerada pedindo a mudança para uma data posterior a atual.|
 | 5.3 | O usuário designa datas novas com período à frente da data atual.| 
 
-# Requisitos funcionais
+# Requisito funcional
 > * Requisito A.2: O usuário deverá poder separar os arquivos em áreas específicas dentro do software para melhor organização, desde que estas áreas tenham sido criadas e tenha arquivos para separar por tarefa.
 
-# Descrições dos casos de uso
+# Descrição do caso de uso
 |UC-002|Separar Arquivos|
 |-|-|
 |Requisitos Relacionados| Requisito A.2 |
@@ -55,7 +55,7 @@
 |Gatilho| O usuário usar o sistema para selecionar os arquivos. |
 |Casos Incluídos| Nenhum.|
 
-##  Fluxos Principais
+##  Fluxo Principal
 **UC-002: Separar Arquivos**
 
 | Passo | Ação |
@@ -66,7 +66,7 @@
 | 4 | O usuário entrará em cada pasta para realizar as tarefas.|
 | 5 | O usuário terminará todas as atividades do dia.| 
 
-## Fluxos Alternativos
+## Fluxo Alternativo
 
 **UC-002: Separar Arquivos.**
 | Passo | Ação |
@@ -80,10 +80,10 @@
 | 5.1 | O usuário faz apenas uma pasta.|
 | 5.2 | A IA irá alertar que existe apenas uma pasta e não tem outro local para mover.|
 
-# Requisitos funcionais
+# Requisito funcional
 > * Requisito A.3: Permitir que os usuários adicionem comentários e notas às fotos enviadas para o sistema, melhorando a documentação das tarefas e a comunicação entre os membros da equipe.
 
-# Descrições dos casos de uso
+# Descrição do caso de uso
 |UC-003|Adicionar Comentários e Notas|
 |-|-|
 |Requisitos Relacionados| Requisito A.3 |
@@ -96,7 +96,7 @@
 |Gatilho| O usuário seleciona a opção de adicionar comentários e notas a uma foto da tarefa no sistema. |
 |Casos Incluídos| Nenhum.|
 
-##  Fluxos Principais
+##  Fluxo Principal
 **UC-003: Adicionar Comentários e Notas**
 
 | Passo | Ação |
@@ -108,7 +108,7 @@
 | 5 | O sistema valida as entradas e adiciona os comentários/notas à foto.|
 | 6 | O sistema armazena a foto com os comentários/notas e notifica o usuário sobre o sucesso da operação.|
 
-## Fluxos Alternativos
+## Fluxo Alternativo
 
 **UC-003: Adicionar Comentários e Notas.**
 | Passo | Ação |
@@ -127,10 +127,10 @@
 | 6.2 | O sistema notifica o usuário sobre a falha no armazenamento. A foto original permanece sem modificações e o usuário tenta novamente ou contata o suporte técnico.|
 
 
-# Requisitos funcionais
+# Requisito funcional
 > * Requisito A.4: O sistema permitirá que o usuário selecione o plano de assinatura que melhor se adapte às suas necessidades. Após a assinatura, o usuário terá acesso a todas as funcionalidades disponíveis no plano escolhido dentro do aplicativo BuildApp.
 
-# Descrições dos casos de uso
+# Descrição do caso de uso
 |UC-004|Assinar Planos|
 |-|-|
 |Requisitos Relacionados| Requisito A.4 |
@@ -143,7 +143,7 @@
 |Gatilho| Necessidade de um software de Gestão de Tarefas.|
 |Casos Incluídos| Nenhum.|
 
-##  Fluxos Principais
+##  Fluxo Principal
 **UC-004: Assinar Planos**
 
 | Passo | Ação |
@@ -154,7 +154,7 @@
 | 4 | Assiste o tutorial de como utilizar a plataforma.|
 | 5 | O Sistema está pronto para uso e com os acessos definidos pelo plano escolhido.|
 
-## Fluxos Alternativos
+## Fluxo Alternativo
 
 **UC-004: Assinar planos.**
 | Passo | Ação |
@@ -166,10 +166,10 @@
 | 4.2 | Cliente contata o suporte para receber treinamento especial.| 
 
 
-# Requisitos funcionais
+# Requisito funcional
 > * Requisito A.5: O sistema deve permitir que o usuário faça o diário de obra e selecione imagens para realizar o mesmo, possui a função automática onde a IA irá fazer o diário de obra apenas utilizando as informações da imagem enviada.
 
-# Descrições dos casos de uso
+# Descrição do caso de uso
 |UC-005|Realizar Diário de Obra|
 |-|-|
 |Requisitos Relacionados| Requisito A.5 |
@@ -182,7 +182,7 @@
 |Gatilho| Necessidade do colaborador de registrar visualmente uma atividade no diário de obra.|
 |Casos Estendidos| UC-005.|
 
-##  Fluxos Principais
+##  Fluxo Principal
 **UC-005: Realizar Diário de Obra**
 
 | Passo | Ação |
@@ -195,7 +195,7 @@
 | 6 | O sistema faz o upload da imagem para o servidor.|
 | 7 | O usuário finaliza a operação.|
 
-## Fluxos Alternativos
+## Fluxo Alternativo
 
 **UC-005: Realizar Diário de Obra**
 | Passo | Ação |
@@ -207,10 +207,10 @@
 | 7.1 | O usuário não aprova o diário de obra.|
 | 7.2 | Solicitar para a IA gerar novamente.|
 
-# Requisitos funcionais
+# Requisito funcional
 > * Requisito A.6: O sistema deve permitir que o usuário tenha o Dashboard de resumo de tarefas.
 
-# Descrições dos casos de uso
+# Descrição do caso de uso
 |UC-006|Dashboard de Resumo de Tarefas.|
 |-|-|
 |Requisitos Relacionados| Requisito A.6 |
@@ -223,7 +223,7 @@
 |Gatilho| Necessidade de supervisionar o andamento das tarefas.|
 |Casos Incluídos| Nenhum.|
 
-##  Fluxos Principais
+##  Fluxo Principal
 
 **UC-006: Dashboard de Resumo de Tarefas**
 | Passo | Ação |
@@ -234,7 +234,7 @@
 | 4 | Monta de forma com que seja cronológico.|
 | 5 | Apresenta o dashboard.|
 
-## Fluxos Alternativos
+## Fluxo Alternativo
 
 **UC-006: Dashboard de Resumo de Tarefas**
 | Passo | Ação |

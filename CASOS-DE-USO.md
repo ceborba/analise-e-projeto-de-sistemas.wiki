@@ -131,10 +131,10 @@
 > * Requisito A.4: O sistema permitirá que o usuário selecione o plano de assinatura que melhor se adapte às suas necessidades. Após a assinatura, o usuário terá acesso a todas as funcionalidades disponíveis no plano escolhido dentro do aplicativo BuildApp.
 
 # Descrição do caso de uso
-|UC-004|Assinar Planos|
+|UC-004|Verificar Planos|
 |-|-|
 |Requisitos Relacionados| Requisito A.4 |
-|Descrição Detalhada| Quem contratar os serviços do software BuildApp terá três opções de assinatura e poderá escolher a que melhor se adapta às suas necessidades, definindo as funções que irá utilizar.|
+|Descrição Detalhada| O usuário ou cliente atuentica o login no software, caso não possua plano ativo deve contratar um para utilizar as funçõesdo software. Quem contratar os serviços do software BuildApp terá três opções de assinatura e poderá escolher a que melhor se adapta às suas necessidades, definindo as funções que irá utilizar.|
 |Pré-Condições| Entrar no site/app da BuildPro.|
 |Pós-Condição de Sucesso| O usuário estará apto para utilizar os recursos do BuildApp.|
 |Pós-Condição de Falha| O usuário terá o seu acesso negado na plataforma do BuildApp.|
@@ -144,7 +144,7 @@
 |Casos Incluídos| Nenhum.|
 
 ##  Fluxo Principal
-**UC-004: Assinar Planos**
+**UC-004: Verificar Planos**
 
 | Passo | Ação |
 |-|-|
@@ -156,7 +156,7 @@
 
 ## Fluxo Alternativo
 
-**UC-004: Assinar planos.**
+**UC-004: Verificar planos.**
 | Passo | Ação |
 |-|-|
 | 3.1 | Problemas no Pagamento.|
@@ -249,7 +249,8 @@
 
 # Diagrama de Casos de Uso
 
-![Blank diagram (1)](https://github.com/ceborba/analise-e-projeto-de-sistemas/assets/168678938/b6cbc236-b20d-4172-9985-724f2ac46976)
+![Blank diagram (3)](https://github.com/ceborba/analise-e-projeto-de-sistemas/assets/168678938/30169ae6-ea36-4550-acb5-95ae826381b6)
+
 
 
 

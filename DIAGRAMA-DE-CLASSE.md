@@ -1,6 +1,7 @@
 # Diagrama de Classe
 
-![Blank diagram (8)](https://github.com/ceborba/analise-e-projeto-de-sistemas/assets/168678938/c6a158b5-2b8b-45a6-8123-ee5dc0bb7ee8)
+![Blank diagram](https://github.com/ceborba/analise-e-projeto-de-sistemas/assets/149452049/a8bb850e-e06b-410b-83a8-f70a495c86a1)
+
 
 
 
